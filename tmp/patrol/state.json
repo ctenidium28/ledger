@@ -54,6 +54,87 @@
       "references": [
         "media/2026-11-20-032622.png"
       ]
+    },
+    "content/ledger/2026-11-16-09-44-49-d.md": {
+      "checked_sha": "534fbbd1f743b59df057878ded25d6af84439d96",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/ledger/2026-11-16-23-31-58-d.md": {
+      "checked_sha": "6eb41f2561464c4b401389b9967bcaa360de74ff",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/ledger/2026-11-17-03-21-01-.md": {
+      "checked_sha": "58e9e23d5a4b6f1c0a72a82f8790868143dea954",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/ledger/2026-11-19-14-08-01-exchange-gains.md": {
+      "checked_sha": "2d6952e7baa6e6b1c2214a3040b5ea077b917058",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/ledger/2026-11-19-14-08-02-money-origin-model.md": {
+      "checked_sha": "f8a1c66e76f19ac5f055db6b9bdf2f4be2b3e58a",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/ledger/2026-11-19-14-08-03-demand-supply.md": {
+      "checked_sha": "60bc24cb089484a77f6ac75105f35f8bbd915ce9",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/ledger/2026-11-19-14-08-04-bank-credit.md": {
+      "checked_sha": "7ed928a492249b30931c3da58df4e69e2d12378f",
+      "checked_at": "2026-12-05",
+      "references": [
+        "content/ledger/2026-11-19-14-08-02-money-origin-model.md"
+      ]
+    },
+    "content/ledger/2026-11-19-14-08-05-productivity-distribution.md": {
+      "checked_sha": "e0d85bc547092db8ceb4487e5596495c0e696394",
+      "checked_at": "2026-12-05",
+      "references": [
+        "content/ledger/2026-11-19-14-08-01-exchange-gains.md"
+      ]
+    },
+    "content/ledger/2026-11-20-06-21-10-.md": {
+      "checked_sha": "63d8706d4084a63d9416714fce157be87b13f80a",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/ledger/2026-11-20-06-26-02-.md": {
+      "checked_sha": "06016ab63f8bba49b024395f5df5d0b3cd840022",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/ledger/2026-11-20-16-43-11-.md": {
+      "checked_sha": "18e5b183e04498831693c1cc41e83948c549a9ab",
+      "checked_at": "2026-12-05",
+      "references": [
+        "content/ledger/2026-11-07-16-16-17-mn26.md"
+      ]
+    },
+    "content/ledger/2026-11-21-15-18-42-breuer.md": {
+      "checked_sha": "b9a509d18c61786cf96ec17033dcafe9dca5b70b",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/ledger/2026-11-23-13-31-23-.md": {
+      "checked_sha": "20fe852004c366d7431f6f7912bc0dc60cf0e3df",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/ledger/2026-11-27-18-24-27-1.md": {
+      "checked_sha": "792fecfe1608094a33f5347c51d0a1d076768558",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/ledger/2026-11-29-20-41-24-sn121-122-1210.md": {
+      "checked_sha": "6644969d9a63f900ac4b3b067821d273000cab44",
+      "checked_at": "2026-12-05",
+      "references": []
     }
   },
   "items": {
@@ -87,6 +168,15 @@
       "anchor": "dp = [0] * (n+1)",
       "proposal": "7個の Python コード例の行頭にある改行禁止スペース（U+00A0）を通常の半角スペースに置換する。各例で置換後に構文解析が通ることを確認。",
       "found_sha": "ae8164c3db5f910c6ccd8ad3f763f9dfecc3ec4b",
+      "processed_approvals": [],
+      "resolved_at": null
+    },
+    "tmp/patrol/2026-12-05.md#05": {
+      "status": "FIX",
+      "source": "content/ledger/2026-11-20-16-43-11-.md",
+      "anchor": "というは仏教において",
+      "proposal": "行苦の「行」を説明する文で「というは仏教において」を「というのは仏教において」に直す。",
+      "found_sha": "18e5b183e04498831693c1cc41e83948c549a9ab",
       "processed_approvals": [],
       "resolved_at": null
     }
@@ -135,23 +225,8 @@
         "content/resources/2026-11-30-01-50-24-sn12-15-ja.md": "9d435d2d4abcfe077f07aa12140f3c27e3fee746",
         "content/resources/2026-11-30-01-50-24-sn12-2-ja.md": "3a4fc870cc3d600a4dab6caa2e71ca362d41c881"
       },
-      "checked_count": 10,
+      "checked_count": 25,
       "pending": [
-        "content/ledger/2026-11-16-09-44-49-d.md",
-        "content/ledger/2026-11-16-23-31-58-d.md",
-        "content/ledger/2026-11-17-03-21-01-.md",
-        "content/ledger/2026-11-19-14-08-01-exchange-gains.md",
-        "content/ledger/2026-11-19-14-08-02-money-origin-model.md",
-        "content/ledger/2026-11-19-14-08-03-demand-supply.md",
-        "content/ledger/2026-11-19-14-08-04-bank-credit.md",
-        "content/ledger/2026-11-19-14-08-05-productivity-distribution.md",
-        "content/ledger/2026-11-20-06-21-10-.md",
-        "content/ledger/2026-11-20-06-26-02-.md",
-        "content/ledger/2026-11-20-16-43-11-.md",
-        "content/ledger/2026-11-21-15-18-42-breuer.md",
-        "content/ledger/2026-11-23-13-31-23-.md",
-        "content/ledger/2026-11-27-18-24-27-1.md",
-        "content/ledger/2026-11-29-20-41-24-sn121-122-1210.md",
         "content/notes/2026-11-06-11-59-55-d.md",
         "content/notes/2026-11-18-08-58-29-2.md",
         "content/notes/2026-11-18-15-49-40-3.md",
@@ -166,7 +241,7 @@
         "content/resources/2026-11-30-01-50-24-sn12-15-ja.md",
         "content/resources/2026-11-30-01-50-24-sn12-2-ja.md"
       ],
-      "next_item_id": 5
+      "next_item_id": 6
     }
   }
 }
