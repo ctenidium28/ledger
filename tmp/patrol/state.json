@@ -1,7 +1,7 @@
 {
   "version": 1,
   "activation_base": "25abf0b0a3d2105812e929b3beaabe90c81bd699",
-  "initial_scan_complete": false,
+  "initial_scan_complete": true,
   "articles": {
     "content/ledger/2026-11-06-11-23-33-1.md": {
       "checked_sha": "ab90975e5ac972055e0d5e9e618a28908a96825c",
@@ -135,6 +135,71 @@
       "checked_sha": "6644969d9a63f900ac4b3b067821d273000cab44",
       "checked_at": "2026-12-05",
       "references": []
+    },
+    "content/notes/2026-11-06-11-59-55-d.md": {
+      "checked_sha": "d357c307a5e4dec5e14ab7519254fce607396841",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/notes/2026-11-18-08-58-29-2.md": {
+      "checked_sha": "2c695162ccd98ccee20d2c54b9a450d31b64ade9",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/notes/2026-11-18-15-49-40-3.md": {
+      "checked_sha": "9dc0e100786a940e1634f6795e9807323a195ab0",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/notes/2026-11-20-05-28-21-.md": {
+      "checked_sha": "2ab6aa44f81f1ee1f29e30e9f414e7ed5a49de15",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/notes/2026-11-26-18-47-50-.md": {
+      "checked_sha": "84161f18cddcb030f5d11bf324c83c6665c078dd",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/notes/2026-12-01-15-40-21-条文形式の決済.md": {
+      "checked_sha": "071338dde8c0ba0c63a9c24d9a6a02527710a79f",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/resources/2026-11-26-15-18-00-chandogya-upanishad-6.md": {
+      "checked_sha": "6001e363c9171663dffce05fb6e4099fa2d413ba",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/resources/2026-11-26-15-25-00-heraclitus-fragments-1.md": {
+      "checked_sha": "0368d2a14688d945756e63b9a3439f84bbcd0ea9",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/resources/2026-11-26-15-25-01-heraclitus-fragments-2.md": {
+      "checked_sha": "c5ef380034dabdd93158043729573e4dedddb872",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/resources/2026-11-30-01-50-24-sn12-1-ja.md": {
+      "checked_sha": "f383a2517df350c95c03c16821f56808d156f1c8",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/resources/2026-11-30-01-50-24-sn12-10-ja.md": {
+      "checked_sha": "0609a18746f9513218147a9593708fb529c798f5",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/resources/2026-11-30-01-50-24-sn12-15-ja.md": {
+      "checked_sha": "9d435d2d4abcfe077f07aa12140f3c27e3fee746",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/resources/2026-11-30-01-50-24-sn12-2-ja.md": {
+      "checked_sha": "3a4fc870cc3d600a4dab6caa2e71ca362d41c881",
+      "checked_at": "2026-12-05",
+      "references": []
     }
   },
   "items": {
@@ -142,7 +207,9 @@
       "status": "NG",
       "source": "tmp/patrol/2026-12-05.md",
       "anchor": "巡回未完了（実行中）",
-      "found_sha": "ab72ccee908922a734ac853235c6df59ac4574e0"
+      "found_sha": "ab72ccee908922a734ac853235c6df59ac4574e0",
+      "resolved_at": "2026-12-05",
+      "resolution": "初回全件検査完了により暫定項目を除去"
     },
     "tmp/patrol/2026-12-05.md#02": {
       "status": "FIX",
@@ -183,7 +250,7 @@
   },
   "runs": {
     "2026-12-05": {
-      "status": "in_progress",
+      "status": "completed",
       "start_head": "ab72ccee908922a734ac853235c6df59ac4574e0",
       "targets": {
         "content/ledger/2026-11-06-11-23-33-1.md": "ab90975e5ac972055e0d5e9e618a28908a96825c",
@@ -225,23 +292,11 @@
         "content/resources/2026-11-30-01-50-24-sn12-15-ja.md": "9d435d2d4abcfe077f07aa12140f3c27e3fee746",
         "content/resources/2026-11-30-01-50-24-sn12-2-ja.md": "3a4fc870cc3d600a4dab6caa2e71ca362d41c881"
       },
-      "checked_count": 25,
-      "pending": [
-        "content/notes/2026-11-06-11-59-55-d.md",
-        "content/notes/2026-11-18-08-58-29-2.md",
-        "content/notes/2026-11-18-15-49-40-3.md",
-        "content/notes/2026-11-20-05-28-21-.md",
-        "content/notes/2026-11-26-18-47-50-.md",
-        "content/notes/2026-12-01-15-40-21-条文形式の決済.md",
-        "content/resources/2026-11-26-15-18-00-chandogya-upanishad-6.md",
-        "content/resources/2026-11-26-15-25-00-heraclitus-fragments-1.md",
-        "content/resources/2026-11-26-15-25-01-heraclitus-fragments-2.md",
-        "content/resources/2026-11-30-01-50-24-sn12-1-ja.md",
-        "content/resources/2026-11-30-01-50-24-sn12-10-ja.md",
-        "content/resources/2026-11-30-01-50-24-sn12-15-ja.md",
-        "content/resources/2026-11-30-01-50-24-sn12-2-ja.md"
-      ],
-      "next_item_id": 6
+      "checked_count": 38,
+      "pending": [],
+      "next_item_id": 6,
+      "rules_sha": "37ff1e1bcfc3c5322d3b9286b2b8b2019dbe355f",
+      "request_blocks": 0
     }
   }
 }
