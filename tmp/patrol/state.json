@@ -2,13 +2,93 @@
   "version": 1,
   "activation_base": "25abf0b0a3d2105812e929b3beaabe90c81bd699",
   "initial_scan_complete": false,
-  "articles": {},
+  "articles": {
+    "content/ledger/2026-11-06-11-23-33-1.md": {
+      "checked_sha": "ab90975e5ac972055e0d5e9e618a28908a96825c",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/ledger/2026-11-07-16-09-33-.md": {
+      "checked_sha": "1d463f79a1787ce93e38c3c79a124e9e856df404",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/ledger/2026-11-07-16-16-17-mn26.md": {
+      "checked_sha": "14e34e7b9ca98119be65d357a9e731df273c7ccc",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/ledger/2026-11-07-16-24-01-.md": {
+      "checked_sha": "2c3955ad0c34f7a00d043ee06265f5e854e76b06",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/ledger/2026-11-07-20-33-46-.md": {
+      "checked_sha": "70901786dbcfddc5eb7a6fe3d1fd6dfea616bbc0",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/ledger/2026-11-07-20-44-07-max-min.md": {
+      "checked_sha": "95a1cd1326db82e75ff80375e549fe3995c1425b",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/ledger/2026-11-07-21-09-39-16bit-board.md": {
+      "checked_sha": "5246681bcb4bb92b44020865753fb0c3d2e3f848",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/ledger/2026-11-07-21-25-20-dp.md": {
+      "checked_sha": "ae8164c3db5f910c6ccd8ad3f763f9dfecc3ec4b",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/ledger/2026-11-07-23-26-43-xornand.md": {
+      "checked_sha": "24db18d13fb0ca8482edb920ae18954c3e815aae",
+      "checked_at": "2026-12-05",
+      "references": []
+    },
+    "content/ledger/2026-11-16-08-33-44-sr.md": {
+      "checked_sha": "ce291a9366a90894ec33eb1ae2d831beb2c246e3",
+      "checked_at": "2026-12-05",
+      "references": [
+        "media/2026-11-20-032622.png"
+      ]
+    }
+  },
   "items": {
     "tmp/patrol/2026-12-05.md#01": {
       "status": "NG",
       "source": "tmp/patrol/2026-12-05.md",
       "anchor": "巡回未完了（実行中）",
       "found_sha": "ab72ccee908922a734ac853235c6df59ac4574e0"
+    },
+    "tmp/patrol/2026-12-05.md#02": {
+      "status": "FIX",
+      "source": "content/ledger/2026-11-06-11-23-33-1.md",
+      "anchor": "文Pが真であるという",
+      "proposal": "T(\"P\") の説明にある「文Pが真であるという」の末尾の「という」を削り、外側の「という命題」を残す。",
+      "found_sha": "ab90975e5ac972055e0d5e9e618a28908a96825c",
+      "processed_approvals": [],
+      "resolved_at": null
+    },
+    "tmp/patrol/2026-12-05.md#03": {
+      "status": "FIX",
+      "source": "content/ledger/2026-11-07-21-09-39-16bit-board.md",
+      "anchor": "def transpose(x):",
+      "proposal": "末尾の Python 関数 `transpose` の行頭にある改行禁止スペース（U+00A0）を通常の半角スペースに置換する。貼り付け時の `SyntaxError` を確認。",
+      "found_sha": "5246681bcb4bb92b44020865753fb0c3d2e3f848",
+      "processed_approvals": [],
+      "resolved_at": null
+    },
+    "tmp/patrol/2026-12-05.md#04": {
+      "status": "FIX",
+      "source": "content/ledger/2026-11-07-21-25-20-dp.md",
+      "anchor": "dp = [0] * (n+1)",
+      "proposal": "7個の Python コード例の行頭にある改行禁止スペース（U+00A0）を通常の半角スペースに置換する。各例で置換後に構文解析が通ることを確認。",
+      "found_sha": "ae8164c3db5f910c6ccd8ad3f763f9dfecc3ec4b",
+      "processed_approvals": [],
+      "resolved_at": null
     }
   },
   "runs": {
@@ -55,18 +135,8 @@
         "content/resources/2026-11-30-01-50-24-sn12-15-ja.md": "9d435d2d4abcfe077f07aa12140f3c27e3fee746",
         "content/resources/2026-11-30-01-50-24-sn12-2-ja.md": "3a4fc870cc3d600a4dab6caa2e71ca362d41c881"
       },
-      "checked_count": 0,
+      "checked_count": 10,
       "pending": [
-        "content/ledger/2026-11-06-11-23-33-1.md",
-        "content/ledger/2026-11-07-16-09-33-.md",
-        "content/ledger/2026-11-07-16-16-17-mn26.md",
-        "content/ledger/2026-11-07-16-24-01-.md",
-        "content/ledger/2026-11-07-20-33-46-.md",
-        "content/ledger/2026-11-07-20-44-07-max-min.md",
-        "content/ledger/2026-11-07-21-09-39-16bit-board.md",
-        "content/ledger/2026-11-07-21-25-20-dp.md",
-        "content/ledger/2026-11-07-23-26-43-xornand.md",
-        "content/ledger/2026-11-16-08-33-44-sr.md",
         "content/ledger/2026-11-16-09-44-49-d.md",
         "content/ledger/2026-11-16-23-31-58-d.md",
         "content/ledger/2026-11-17-03-21-01-.md",
@@ -96,7 +166,7 @@
         "content/resources/2026-11-30-01-50-24-sn12-15-ja.md",
         "content/resources/2026-11-30-01-50-24-sn12-2-ja.md"
       ],
-      "next_item_id": 2
+      "next_item_id": 5
     }
   }
 }
