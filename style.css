@@ -259,3 +259,6 @@ button { cursor: pointer; }
 }
 .article-reference-panel .article-body { font-size: 1em; }
 .article-reference-panel .article-tags { margin: 0 0 10px; }
+
+/* Highlight.js の配色を既存のコードブロック背景・フォントと併用する。 */
+.article-body pre code.hljs { display: block; padding: 0; overflow: visible; background: transparent; color: #c9d1d9; }

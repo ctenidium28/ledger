@@ -44,6 +44,17 @@ def media_fields(metadata: dict, name: str) -> list[str]:
     return [item.strip() for item in value if isinstance(item, str) and item.strip()]
 
 
+def genre_parts(metadata: dict) -> list[str]:
+    """ジャンルは仮想フォルダのパス。未指定ならコレクション直下に表示する。"""
+    value = metadata.get("genre")
+    if value is None or value == "":
+        return []
+    if not isinstance(value, str):
+        # 手動編集時に YAML が数値などと解釈した場合も分類を失わない。
+        value = str(value)
+    return [part.strip() for part in value.split("/") if part.strip()]
+
+
 def read_collection(section: str) -> list[dict]:
     directory = CONTENT / section
     results = []
@@ -66,6 +77,7 @@ def read_collection(section: str) -> list[dict]:
             raise ValueError(f"不正な執筆・加筆タグ: {path.relative_to(ROOT)}: {attribution!r}")
         results.append({
             "tags": tags,
+            "genre": genre_parts(metadata),
             "id": path.stem,
             "title": str(metadata["title"]).strip(),
             "excerpt": excerpt(body),

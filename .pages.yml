@@ -37,6 +37,11 @@ content:
         label: 題名
         type: string
         required: true
+      - name: genre
+        label: ジャンル（任意）
+        type: string
+        required: false
+        description: "例：哲学/インド哲学/仏教。半角スラッシュで階層を区切る。空欄なら最上位に表示。"
       # 4つの許可パターンのみ選択可能。初稿は必須、加筆は任意。
       - name: attribution
         label: 執筆・加筆タグ（必須）
@@ -94,6 +99,11 @@ content:
         label: 題名
         type: string
         required: true
+      - name: genre
+        label: ジャンル（任意）
+        type: string
+        required: false
+        description: "例：哲学/インド哲学/仏教。半角スラッシュで階層を区切る。空欄なら最上位に表示。"
       # 4つの許可パターンのみ選択可能。初稿は必須、加筆は任意。
       - name: attribution
         label: 執筆・加筆タグ（必須）
@@ -151,6 +161,11 @@ content:
         label: 題名
         type: string
         required: true
+      - name: genre
+        label: ジャンル（任意）
+        type: string
+        required: false
+        description: "例：哲学/インド哲学/仏教。半角スラッシュで階層を区切る。空欄なら最上位に表示。"
       # 4つの許可パターンのみ選択可能。初稿は必須、加筆は任意。
       - name: attribution
         label: 執筆・加筆タグ（必須）

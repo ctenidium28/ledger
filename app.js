@@ -32,7 +32,7 @@
   function getRoute() {
     let parts;
     try {
-      parts = decodeURIComponent((location.hash || "#/ledger").replace(/^#\/?/, "")).split("/");
+      parts = (location.hash || "#/ledger").replace(/^#\/?/, "").split("/").map(decodeURIComponent);
     } catch {
       return ["ledger"];
     }
@@ -79,29 +79,78 @@
     return tags.childElementCount ? tags : null;
   }
 
-  function renderCollection(section) {
+  function genreOf(entry) {
+    return Array.isArray(entry.genre) ? entry.genre : [];
+  }
+
+  function collectionLink(section, genre = []) {
+    return "#/" + [section, ...genre].map(encodeURIComponent).join("/");
+  }
+
+  // entries は既に新しい順。フォルダは最も新しい子孫記事の位置に並べる。
+  function collectionItems(entries, genre) {
+    const items = [];
+    const folders = new Map();
+    for (const entry of entries) {
+      const path = genreOf(entry);
+      if (!genre.every((part, i) => path[i] === part)) continue;
+      if (path.length === genre.length) {
+        items.push({ type: "article", entry });
+      } else if (path.length > genre.length) {
+        const name = path[genre.length];
+        let folder = folders.get(name);
+        if (!folder) {
+          folder = { type: "folder", name, count: 0 };
+          folders.set(name, folder);
+          items.push(folder);
+        }
+        folder.count++;
+      }
+    }
+    return items;
+  }
+
+  function renderCollection(section, genre = []) {
     const sectionTitle = sectionTitles[section];
     const entries = data[section] || [];
-    content.replaceChildren(heading(sectionTitle));
+    const items = collectionItems(entries, genre);
+    if (genre.length && !items.length) return renderNotFound();
+    const titleText = genre.length ? genre[genre.length - 1] : sectionTitle;
+    content.replaceChildren();
+    if (genre.length) {
+      const parent = genre.slice(0, -1);
+      const back = element("a", "back-link", "← " + (parent[parent.length - 1] || sectionTitle) + "に戻る");
+      back.href = collectionLink(section, parent);
+      content.append(back);
+    }
+    content.append(heading(titleText));
     const list = element("ul", "article-list");
-    if (entries.length === 0) {
+    if (items.length === 0) {
       content.append(element("p", "empty", "記事はまだありません。「新規作成」から追加できます。"));
     } else {
-      for (const entry of entries) {
+      for (const row of items) {
         const item = element("li", "article-item");
         const title = element("h2");
-        const anchor = element("a", "", entry.title);
-        anchor.href = linkTo(section, entry.id);
-        title.append(anchor);
-        item.append(title, element("p", "", entry.excerpt || ""));
-        const tags = renderTags(entry);
-        if (tags) item.append(tags);
+        if (row.type === "folder") {
+          const anchor = element("a", "", row.name);
+          anchor.href = collectionLink(section, [...genre, row.name]);
+          title.append(anchor);
+          item.append(title, element("p", "folder-count", row.count + "件の記事"));
+        } else {
+          const entry = row.entry;
+          const anchor = element("a", "", entry.title);
+          anchor.href = linkTo(section, entry.id);
+          title.append(anchor);
+          item.append(title, element("p", "", entry.excerpt || ""));
+          const tags = renderTags(entry);
+          if (tags) item.append(tags);
+        }
         list.append(item);
       }
       content.append(list);
     }
     updateNavigation(section);
-    document.title = `${sectionTitle} | 知識台帳`;
+    document.title = [...[sectionTitle], ...genre, "知識台帳"].join(" | ");
   }
 
   // Pages CMS が $$ の行末に付けた空白を除去する。
@@ -183,8 +232,11 @@
   // 明示的な同サイト記事リンクだけ展開する。その他のリンクは従来どおり。
   function resolveArticleReference(anchor) {
     let url;
-    try { url = new URL(anchor.getAttribute("href"), window.location.href); }
+    const href = anchor.getAttribute("href");
+    if (!href) return null;
+    try { url = new URL(href, window.location.href); }
     catch { return null; }
+    if (!["http:", "https:", "file:"].includes(url.protocol)) return null;
     let section, id, match;
     if (url.hostname === "github.com") {
       match = url.pathname.match(/^\/ctenidium28\/ledger\/blob\/[^/]+\/content\/(resources|notes|ledger)\/(.+)\.md$/);
@@ -192,8 +244,15 @@
     } else if (url.hostname === "raw.githubusercontent.com") {
       match = url.pathname.match(/^\/ctenidium28\/ledger\/[^/]+\/content\/(resources|notes|ledger)\/(.+)\.md$/);
       if (match) { section = match[1]; id = match[2]; }
-    } else if (url.origin === window.location.origin && /\/(?:index\.html)?$/.test(url.pathname)) {
-      match = url.hash.match(/^#\/article\/(resources|notes|ledger)\/([^/?#]+)/);
+    } else {
+      // 公開サイトの絶対URLと、現在の配置（ローカル確認を含む）の相対URLに対応。
+      const canonical = url.origin === "https://ctenidium28.github.io" &&
+        ["/ledger", "/ledger/", "/ledger/index.html"].includes(url.pathname);
+      const localBase = new URL("./", window.location.href);
+      const local = url.origin === localBase.origin &&
+        [localBase.pathname, localBase.pathname + "index.html"].includes(url.pathname);
+      if (!canonical && !local) return null;
+      match = url.hash.match(/^#\/article\/(resources|notes|ledger)\/([^/?#]+)\/?$/);
       if (match) { section = match[1]; id = match[2]; }
     }
     if (!section || !id) return null;
@@ -210,6 +269,7 @@
       anchor.removeAttribute("target");
       anchor.removeAttribute("rel");
       anchor.addEventListener("click", event => {
+        if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
         const host = element("span", "article-reference");
         const heading = element("span", "article-reference-heading");
@@ -230,6 +290,29 @@
     }
   }
 
+  // 言語名のあるフェンス付きコードのみを色分けする。
+  // 無指定・未対応言語は従来の表示のままにする。
+  function highlightCode(wrapper) {
+    const hljs = window.hljs;
+    if (!hljs?.highlight || !hljs?.getLanguage) return;
+    const aliases = new Map([["x86", "x86asm"], ["asm", "x86asm"], ["nasm", "x86asm"],
+      ["masm", "x86asm"], ["c++", "cpp"], ["h++", "cpp"]]);
+    for (const code of wrapper.querySelectorAll("pre code")) {
+      const langClass = [...code.classList].find(name => name.startsWith("language-"));
+      if (!langClass || code.children.length) continue;
+      const label = langClass.slice("language-".length).toLowerCase();
+      const language = aliases.get(label) || label;
+      if (!hljs.getLanguage(language)) continue;
+      try {
+        const result = hljs.highlight(code.textContent, { language, ignoreIllegals: true });
+        code.innerHTML = window.DOMPurify.sanitize(result.value);
+        code.classList.add("hljs");
+      } catch (error) {
+        console.warn("Code highlighting failed", language, error);
+      }
+    }
+  }
+
   function renderMarkdown(body) {
     const wrapper = element("div", "article-body");
     // CDNが使えない場合はプレーンテキストで表示し、外部ライブラリ不達でも内容を失わない。
@@ -239,13 +322,14 @@
     }
     const untrustedHtml = window.marked.parse(normalizeMathDelimiters(body), { gfm: true, breaks: true });
     wrapper.innerHTML = window.DOMPurify.sanitize(untrustedHtml);
-    enableArticleReferences(wrapper);
     wrapper.querySelectorAll("a").forEach(a => {
       if (a.href.startsWith("http:" ) || a.href.startsWith("https:")) {
         a.target = "_blank";
         a.rel = "noopener noreferrer";
       }
     });
+    enableArticleReferences(wrapper);
+    highlightCode(wrapper);
     return wrapper;
   }
 
@@ -254,8 +338,9 @@
     const entries = data[section] || [];
     const entry = entries.find(entry => entry.id === id);
     if (!entry) return renderNotFound();
-    const back = element("a", "back-link", `← ${sectionTitles[section]}に戻る`);
-    back.href = `#/${section}`;
+    const genre = genreOf(entry);
+    const back = element("a", "back-link", "← " + (genre[genre.length - 1] || sectionTitles[section]) + "に戻る");
+    back.href = collectionLink(section, genre);
     const head = element("header", "article-head");
     head.append(element("h1", "", entry.title));
     const tags = renderTags(entry);
@@ -279,10 +364,10 @@
 
   function render() {
     if (!data) return;
-    const [page, section, id] = getRoute();
+    const [page, ...parts] = getRoute();
     if (page === "memo") renderMemo();
-    else if (Object.hasOwn(sectionTitles, page)) renderCollection(page);
-    else if (page === "article" && section && id) renderArticle(section, id);
+    else if (Object.hasOwn(sectionTitles, page)) renderCollection(page, parts);
+    else if (page === "article" && parts.length === 2) renderArticle(parts[0], parts[1]);
     else renderNotFound();
   }
 
