@@ -1,5 +1,6 @@
 ---
 title: 物々交換から貨幣を構成する
+genre: 経済学
 attribution: llm_human
 ---
 物々交換しか存在しない社会を考える。
