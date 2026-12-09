@@ -1,5 +1,6 @@
 ---
 title: 生産性と付加価値、所得分配
+genre: 経済学
 attribution: llm
 ---
 [交換の利益と価値の区別](https://github.com/ctenidium28/ledger/blob/main/content/ledger/2026-11-19-14-08-01-exchange-gains.md)では、貨幣が社会の中を移動することと、交換による利益や付加価値が生じることを区別した。
