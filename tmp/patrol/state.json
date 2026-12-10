@@ -217,8 +217,15 @@
       "anchor": "文Pが真であるという",
       "proposal": "T(\"P\") の説明にある「文Pが真であるという」の末尾の「という」を削り、外側の「という命題」を残す。",
       "found_sha": "ab90975e5ac972055e0d5e9e618a28908a96825c",
-      "processed_approvals": [],
-      "resolved_at": null
+      "processed_approvals": [
+        {
+          "record": "tmp/patrol/2026-12-05.md",
+          "text": "すべて承認.",
+          "processed_at": "2026-12-10"
+        }
+      ],
+      "resolved_at": "2026-12-10",
+      "resolution": "「自己言及」の該当文がすでに承認案どおりであることを確認。"
     },
     "tmp/patrol/2026-12-05.md#03": {
       "status": "FIX",
@@ -226,8 +233,15 @@
       "anchor": "def transpose(x):",
       "proposal": "末尾の Python 関数 `transpose` の行頭にある改行禁止スペース（U+00A0）を通常の半角スペースに置換する。貼り付け時の `SyntaxError` を確認。",
       "found_sha": "5246681bcb4bb92b44020865753fb0c3d2e3f848",
-      "processed_approvals": [],
-      "resolved_at": null
+      "processed_approvals": [
+        {
+          "record": "tmp/patrol/2026-12-05.md",
+          "text": "すべて承認.",
+          "processed_at": "2026-12-10"
+        }
+      ],
+      "resolved_at": "2026-12-10",
+      "resolution": "「16bit-board上の行列転置」末尾の transpose の字下げを半角スペースに修正。"
     },
     "tmp/patrol/2026-12-05.md#04": {
       "status": "FIX",
@@ -235,8 +249,15 @@
       "anchor": "dp = [0] * (n+1)",
       "proposal": "7個の Python コード例の行頭にある改行禁止スペース（U+00A0）を通常の半角スペースに置換する。各例で置換後に構文解析が通ることを確認。",
       "found_sha": "ae8164c3db5f910c6ccd8ad3f763f9dfecc3ec4b",
-      "processed_approvals": [],
-      "resolved_at": null
+      "processed_approvals": [
+        {
+          "record": "tmp/patrol/2026-12-05.md",
+          "text": "すべて承認.",
+          "processed_at": "2026-12-10"
+        }
+      ],
+      "resolved_at": "2026-12-10",
+      "resolution": "「部分列DP」の Python コード例7件の字下げを半角スペースに修正。"
     },
     "tmp/patrol/2026-12-05.md#05": {
       "status": "FIX",
@@ -244,8 +265,15 @@
       "anchor": "というは仏教において",
       "proposal": "行苦の「行」を説明する文で「というは仏教において」を「というのは仏教において」に直す。",
       "found_sha": "18e5b183e04498831693c1cc41e83948c549a9ab",
-      "processed_approvals": [],
-      "resolved_at": null
+      "processed_approvals": [
+        {
+          "record": "tmp/patrol/2026-12-05.md",
+          "text": "すべて承認.",
+          "processed_at": "2026-12-10"
+        }
+      ],
+      "resolved_at": "2026-12-10",
+      "resolution": "「一切皆苦、三苦、戯論」の「というは仏教において」を「というのは仏教において」に修正。"
     },
     "tmp/patrol/2026-12-10.md#01": {
       "status": "NG",
@@ -253,6 +281,42 @@
       "anchor": "巡回未完了（実行中）",
       "found_sha": "4843d5da3498896f4103f2ca1d3824e7713a59c3",
       "resolved_at": null
+    },
+    "tmp/patrol/2026-12-10.md#02": {
+      "status": "OK",
+      "source": "content/ledger/2026-11-06-11-23-33-1.md",
+      "anchor": "文Pが真であるという",
+      "approval": "tmp/patrol/2026-12-05.md#02",
+      "found_sha": "38f6e473860bae4e710e4eab133144d4ae107ba2",
+      "resolved_at": "2026-12-10",
+      "resolution": "「自己言及」の該当文がすでに承認案どおりであることを確認。"
+    },
+    "tmp/patrol/2026-12-10.md#03": {
+      "status": "OK",
+      "source": "content/ledger/2026-11-07-21-09-39-16bit-board.md",
+      "anchor": "def transpose(x):",
+      "approval": "tmp/patrol/2026-12-05.md#03",
+      "found_sha": "e776f6daea4ca2d33155913a34bc7470308b8a21",
+      "resolved_at": "2026-12-10",
+      "resolution": "「16bit-board上の行列転置」末尾の transpose の字下げを半角スペースに修正。"
+    },
+    "tmp/patrol/2026-12-10.md#04": {
+      "status": "OK",
+      "source": "content/ledger/2026-11-07-21-25-20-dp.md",
+      "anchor": "dp = [0] * (n+1)",
+      "approval": "tmp/patrol/2026-12-05.md#04",
+      "found_sha": "90960c68ab3051b5eb95eefee67f3e8a26eda36e",
+      "resolved_at": "2026-12-10",
+      "resolution": "「部分列DP」の Python コード例7件の字下げを半角スペースに修正。"
+    },
+    "tmp/patrol/2026-12-10.md#05": {
+      "status": "OK",
+      "source": "content/ledger/2026-11-20-16-43-11-.md",
+      "anchor": "というは仏教において",
+      "approval": "tmp/patrol/2026-12-05.md#05",
+      "found_sha": "73657582b39f886fe30acc1ac4e72ef6601a6d10",
+      "resolved_at": "2026-12-10",
+      "resolution": "「一切皆苦、三苦、戯論」の「というは仏教において」を「というのは仏教において」に修正。"
     }
   },
   "runs": {
@@ -382,7 +446,7 @@
         "content/ledger/2026-12-07-10-47-00-custom-cpu-isa.md",
         "content/ledger/2026-12-08-04-41-06-sn22-1精読.md"
       ],
-      "next_item_id": 2,
+      "next_item_id": 6,
       "rules_sha": "37ff1e1bcfc3c5322d3b9286b2b8b2019dbe355f",
       "request_blocks": 1,
       "pending_requests": [
