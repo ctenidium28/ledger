@@ -231,6 +231,11 @@
       "references": [
         "content/ledger/2026-11-29-20-41-24-sn121-122-1210.md"
       ]
+    },
+    "content/resources/2026-12-10-09-00-00-mn26-ja.md": {
+      "checked_at": "2026-12-10",
+      "checked_sha": "2a78c544dd264072eac907e33695f748f69e7a69",
+      "references": []
     }
   },
   "items": {
@@ -412,6 +417,16 @@
       "proposal": "「SN22.1, 5精読」の「五蘊と自己の混同」の箇条書きで、「五蘊が自己の中になる」を、直前の引用に対応する「五蘊が自己の中にある」に修正する案。",
       "processed_approvals": [],
       "resolved_at": null
+    },
+    "tmp/patrol/2026-12-10.md#12": {
+      "status": "OK",
+      "source": "tmp/patrol/requests.md",
+      "anchor": "MN26の翻訳記事追加",
+      "found_sha": "48657c53d3267a24360bb80ff5a0483fb2cbeb31",
+      "processed_approvals": [],
+      "resolved_at": "2026-12-10",
+      "created": "content/resources/2026-12-10-09-00-00-mn26-ja.md",
+      "root_blob_sha": "13c55a047999949e081742fa770cffb971acf12b"
     }
   },
   "runs": {
@@ -511,15 +526,20 @@
         "content/resources/2026-11-30-01-50-24-sn12-15-ja.md": "9d435d2d4abcfe077f07aa12140f3c27e3fee746",
         "content/resources/2026-11-30-01-50-24-sn12-2-ja.md": "3a4fc870cc3d600a4dab6caa2e71ca362d41c881"
       },
-      "checked_count": 27,
+      "checked_count": 28,
       "pending": [],
-      "next_item_id": 12,
+      "next_item_id": 13,
       "rules_sha": "37ff1e1bcfc3c5322d3b9286b2b8b2019dbe355f",
       "request_blocks": 6,
-      "pending_requests": [
-        "MN26の翻訳記事追加"
+      "pending_requests": [],
+      "deferred_rechecks": [],
+      "created_articles": [
+        "content/resources/2026-12-10-09-00-00-mn26-ja.md"
       ],
-      "deferred_rechecks": []
+      "open_items": [
+        "tmp/patrol/2026-12-10.md#08",
+        "tmp/patrol/2026-12-10.md#11"
+      ]
     }
   }
 }
