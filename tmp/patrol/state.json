@@ -316,7 +316,8 @@
       "source": "tmp/patrol/2026-12-10.md",
       "anchor": "巡回未完了（実行中）",
       "found_sha": "4843d5da3498896f4103f2ca1d3824e7713a59c3",
-      "resolved_at": null
+      "resolved_at": "2026-12-10",
+      "resolution": "全対象の照合・差分検査と依頼判定を完了"
     },
     "tmp/patrol/2026-12-10.md#02": {
       "status": "OK",
@@ -480,7 +481,7 @@
       "request_blocks": 0
     },
     "2026-12-10": {
-      "status": "in_progress",
+      "status": "completed",
       "start_head": "4843d5da3498896f4103f2ca1d3824e7713a59c3",
       "targets": {
         "content/ledger/2026-11-06-11-23-33-1.md": "38f6e473860bae4e710e4eab133144d4ae107ba2",
@@ -539,7 +540,10 @@
       "open_items": [
         "tmp/patrol/2026-12-10.md#08",
         "tmp/patrol/2026-12-10.md#11"
-      ]
+      ],
+      "inventory_at_finish": 43,
+      "checked_existing": 27,
+      "checked_new_resource": 1
     }
   }
 }
