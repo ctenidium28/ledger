@@ -317,6 +317,70 @@
       "found_sha": "73657582b39f886fe30acc1ac4e72ef6601a6d10",
       "resolved_at": "2026-12-10",
       "resolution": "「一切皆苦、三苦、戯論」の「というは仏教において」を「というのは仏教において」に修正。"
+    },
+    "tmp/patrol/2026-12-10.md#06": {
+      "status": "OK",
+      "source": "content/ledger/2026-11-17-03-21-01-.md",
+      "anchor": "URLに台帳内の記事を入れる",
+      "found_sha": "d63fd38f515100cf52a45577a29eb0b09de8f48b",
+      "processed_approvals": [],
+      "resolved_at": "2026-12-10",
+      "references": [
+        "content/ledger/2026-11-16-23-31-58-d.md"
+      ]
+    },
+    "tmp/patrol/2026-12-10.md#07": {
+      "status": "OK",
+      "source": "content/ledger/2026-11-29-20-41-24-sn121-122-1210.md",
+      "anchor": "URLの中に、ページ内リンクを貼る。リンク先は資料の中のSN12.1。下のSN12.2, SN12.10, SN12.15についても同様にリンクを追加する。",
+      "found_sha": "546e8a4567c06276c0c409849b14b82780a069ea",
+      "processed_approvals": [],
+      "resolved_at": "2026-12-10",
+      "references": [
+        "content/resources/2026-11-30-01-50-24-sn12-1-ja.md",
+        "content/resources/2026-11-30-01-50-24-sn12-2-ja.md",
+        "content/resources/2026-11-30-01-50-24-sn12-10-ja.md",
+        "content/resources/2026-11-30-01-50-24-sn12-15-ja.md"
+      ]
+    },
+    "tmp/patrol/2026-12-10.md#08": {
+      "status": "?",
+      "source": "content/ledger/2026-11-29-20-41-24-sn121-122-1210.md",
+      "anchor": "__に\"MN ??\"または\"SN ??.??\"のような簡単な表記(増支部など他の資料であっても同様の表記)で該当する仏典を明記する。",
+      "found_sha": "546e8a4567c06276c0c409849b14b82780a069ea",
+      "processed_approvals": [],
+      "resolved_at": null
+    },
+    "tmp/patrol/2026-12-10.md#09": {
+      "status": "OK",
+      "source": "content/ledger/2026-11-29-20-41-24-sn121-122-1210.md",
+      "anchor": "ここの引用の翻訳を、同リポジトリ内にある資料のものに差し替える",
+      "found_sha": "546e8a4567c06276c0c409849b14b82780a069ea",
+      "processed_approvals": [],
+      "resolved_at": "2026-12-10",
+      "references": [
+        "content/resources/2026-11-30-01-50-24-sn12-15-ja.md"
+      ]
+    },
+    "tmp/patrol/2026-12-10.md#10": {
+      "status": "OK",
+      "source": "content/ledger/2026-12-07-00-50-45-リンクレジスタ.md",
+      "anchor": "\"自作のもの\"に台帳内の仕様書の記事をリンクさせる",
+      "found_sha": "d1fde740aae5582d88e72004a17c884a6311a74a",
+      "processed_approvals": [],
+      "resolved_at": "2026-12-10",
+      "references": [
+        "content/ledger/2026-12-07-10-47-00-custom-cpu-isa.md"
+      ]
+    },
+    "tmp/patrol/2026-12-10.md#11": {
+      "status": "FIX",
+      "source": "content/ledger/2026-12-08-04-41-06-sn22-1精読.md",
+      "anchor": "五蘊が自己の中になる",
+      "found_sha": "937f12d662e7617a1a7bf48b4131f34a7d92568b",
+      "proposal": "「SN22.1, 5精読」の「五蘊と自己の混同」の箇条書きで、「五蘊が自己の中になる」を、直前の引用に対応する「五蘊が自己の中にある」に修正する案。",
+      "processed_approvals": [],
+      "resolved_at": null
     }
   },
   "runs": {
@@ -446,9 +510,9 @@
         "content/ledger/2026-12-07-10-47-00-custom-cpu-isa.md",
         "content/ledger/2026-12-08-04-41-06-sn22-1精読.md"
       ],
-      "next_item_id": 6,
+      "next_item_id": 12,
       "rules_sha": "37ff1e1bcfc3c5322d3b9286b2b8b2019dbe355f",
-      "request_blocks": 1,
+      "request_blocks": 6,
       "pending_requests": [
         "MN26の翻訳記事追加"
       ]
