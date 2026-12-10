@@ -4,18 +4,18 @@
   "initial_scan_complete": true,
   "articles": {
     "content/ledger/2026-11-06-11-23-33-1.md": {
-      "checked_sha": "ab90975e5ac972055e0d5e9e618a28908a96825c",
-      "checked_at": "2026-12-05",
+      "checked_sha": "38f6e473860bae4e710e4eab133144d4ae107ba2",
+      "checked_at": "2026-12-10",
       "references": []
     },
     "content/ledger/2026-11-07-16-09-33-.md": {
-      "checked_sha": "1d463f79a1787ce93e38c3c79a124e9e856df404",
-      "checked_at": "2026-12-05",
+      "checked_sha": "682defec8ac11669d8802550fbe767e7297609d8",
+      "checked_at": "2026-12-10",
       "references": []
     },
     "content/ledger/2026-11-07-16-16-17-mn26.md": {
-      "checked_sha": "14e34e7b9ca98119be65d357a9e731df273c7ccc",
-      "checked_at": "2026-12-05",
+      "checked_sha": "55383ca55a25bc4993942c1cdeae404c6fce05ec",
+      "checked_at": "2026-12-10",
       "references": []
     },
     "content/ledger/2026-11-07-16-24-01-.md": {
@@ -24,94 +24,96 @@
       "references": []
     },
     "content/ledger/2026-11-07-20-33-46-.md": {
-      "checked_sha": "70901786dbcfddc5eb7a6fe3d1fd6dfea616bbc0",
-      "checked_at": "2026-12-05",
+      "checked_sha": "f2ccaa010963b0711a6a41d08113a2028f98d83b",
+      "checked_at": "2026-12-10",
       "references": []
     },
     "content/ledger/2026-11-07-20-44-07-max-min.md": {
-      "checked_sha": "95a1cd1326db82e75ff80375e549fe3995c1425b",
-      "checked_at": "2026-12-05",
+      "checked_sha": "843e865f3b60b755e3fc8aa92eea4be83883bca5",
+      "checked_at": "2026-12-10",
       "references": []
     },
     "content/ledger/2026-11-07-21-09-39-16bit-board.md": {
-      "checked_sha": "5246681bcb4bb92b44020865753fb0c3d2e3f848",
-      "checked_at": "2026-12-05",
+      "checked_sha": "acceb9f152a03431ea868b0fc72774c4bc3808a7",
+      "checked_at": "2026-12-10",
       "references": []
     },
     "content/ledger/2026-11-07-21-25-20-dp.md": {
-      "checked_sha": "ae8164c3db5f910c6ccd8ad3f763f9dfecc3ec4b",
-      "checked_at": "2026-12-05",
+      "checked_sha": "261e30bd3bf4ece09877c89bb3ccc98f0d39bf47",
+      "checked_at": "2026-12-10",
       "references": []
     },
     "content/ledger/2026-11-07-23-26-43-xornand.md": {
-      "checked_sha": "24db18d13fb0ca8482edb920ae18954c3e815aae",
-      "checked_at": "2026-12-05",
+      "checked_sha": "eea0a2512d7a72144e13e6f09208a8c3798962ee",
+      "checked_at": "2026-12-10",
       "references": []
     },
     "content/ledger/2026-11-16-08-33-44-sr.md": {
-      "checked_sha": "ce291a9366a90894ec33eb1ae2d831beb2c246e3",
-      "checked_at": "2026-12-05",
+      "checked_sha": "8ef5a7872c6f49a1c8a8b3531994b600bfb5b073",
+      "checked_at": "2026-12-10",
       "references": [
         "media/2026-11-20-032622.png"
       ]
     },
     "content/ledger/2026-11-16-09-44-49-d.md": {
-      "checked_sha": "534fbbd1f743b59df057878ded25d6af84439d96",
-      "checked_at": "2026-12-05",
+      "checked_sha": "f8b27b409e3abfb3ce88d75ee8f36657841fc0ef",
+      "checked_at": "2026-12-10",
       "references": []
     },
     "content/ledger/2026-11-16-23-31-58-d.md": {
-      "checked_sha": "6eb41f2561464c4b401389b9967bcaa360de74ff",
-      "checked_at": "2026-12-05",
+      "checked_sha": "9c36f65314542469cad799403580b1645c5152b6",
+      "checked_at": "2026-12-10",
       "references": []
     },
     "content/ledger/2026-11-17-03-21-01-.md": {
-      "checked_sha": "58e9e23d5a4b6f1c0a72a82f8790868143dea954",
-      "checked_at": "2026-12-05",
-      "references": []
+      "checked_sha": "7fc7aaf2fba0d7c9f48d7c85560856e02dd1afdd",
+      "checked_at": "2026-12-10",
+      "references": [
+        "content/ledger/2026-11-16-23-31-58-d.md"
+      ]
     },
     "content/ledger/2026-11-19-14-08-01-exchange-gains.md": {
-      "checked_sha": "2d6952e7baa6e6b1c2214a3040b5ea077b917058",
-      "checked_at": "2026-12-05",
+      "checked_sha": "cfec9e9df561556c992c6eedca593bce745b157e",
+      "checked_at": "2026-12-10",
       "references": []
     },
     "content/ledger/2026-11-19-14-08-02-money-origin-model.md": {
-      "checked_sha": "f8a1c66e76f19ac5f055db6b9bdf2f4be2b3e58a",
-      "checked_at": "2026-12-05",
+      "checked_sha": "9d8fdc3f4e3072edbb406db32ffa619edeb4975a",
+      "checked_at": "2026-12-10",
       "references": []
     },
     "content/ledger/2026-11-19-14-08-03-demand-supply.md": {
-      "checked_sha": "60bc24cb089484a77f6ac75105f35f8bbd915ce9",
-      "checked_at": "2026-12-05",
+      "checked_sha": "683a655b6528885b9590aeec8652bfb16cca1394",
+      "checked_at": "2026-12-10",
       "references": []
     },
     "content/ledger/2026-11-19-14-08-04-bank-credit.md": {
-      "checked_sha": "7ed928a492249b30931c3da58df4e69e2d12378f",
-      "checked_at": "2026-12-05",
+      "checked_sha": "e5a48d081d9e2307c1e42344f0b09b483c842320",
+      "checked_at": "2026-12-10",
       "references": [
         "content/ledger/2026-11-19-14-08-02-money-origin-model.md"
       ]
     },
     "content/ledger/2026-11-19-14-08-05-productivity-distribution.md": {
-      "checked_sha": "e0d85bc547092db8ceb4487e5596495c0e696394",
-      "checked_at": "2026-12-05",
+      "checked_sha": "0f0915248b59476439ccf103143768acc104456f",
+      "checked_at": "2026-12-10",
       "references": [
         "content/ledger/2026-11-19-14-08-01-exchange-gains.md"
       ]
     },
     "content/ledger/2026-11-20-06-21-10-.md": {
-      "checked_sha": "63d8706d4084a63d9416714fce157be87b13f80a",
-      "checked_at": "2026-12-05",
+      "checked_sha": "2d2a331d676418b71769aa42ad853dcc4bd556a0",
+      "checked_at": "2026-12-10",
       "references": []
     },
     "content/ledger/2026-11-20-06-26-02-.md": {
-      "checked_sha": "06016ab63f8bba49b024395f5df5d0b3cd840022",
-      "checked_at": "2026-12-05",
+      "checked_sha": "113fda2030096b0b657d766a16c714cbcb878b19",
+      "checked_at": "2026-12-10",
       "references": []
     },
     "content/ledger/2026-11-20-16-43-11-.md": {
-      "checked_sha": "18e5b183e04498831693c1cc41e83948c549a9ab",
-      "checked_at": "2026-12-05",
+      "checked_sha": "b700f5818f8cdcce13cf26ad9c5ac83878bb0918",
+      "checked_at": "2026-12-10",
       "references": [
         "content/ledger/2026-11-07-16-16-17-mn26.md"
       ]
@@ -122,19 +124,24 @@
       "references": []
     },
     "content/ledger/2026-11-23-13-31-23-.md": {
-      "checked_sha": "20fe852004c366d7431f6f7912bc0dc60cf0e3df",
-      "checked_at": "2026-12-05",
+      "checked_sha": "e5339c0f52ad42ce19e9621a195ef7b46a1e9122",
+      "checked_at": "2026-12-10",
       "references": []
     },
     "content/ledger/2026-11-27-18-24-27-1.md": {
-      "checked_sha": "792fecfe1608094a33f5347c51d0a1d076768558",
-      "checked_at": "2026-12-05",
+      "checked_sha": "b82c5196b12eab9a75a8f33ca98d5591d3f9b6ff",
+      "checked_at": "2026-12-10",
       "references": []
     },
     "content/ledger/2026-11-29-20-41-24-sn121-122-1210.md": {
-      "checked_sha": "6644969d9a63f900ac4b3b067821d273000cab44",
-      "checked_at": "2026-12-05",
-      "references": []
+      "checked_sha": "f5c27a80621c5a531bd725953a6dd4e3eb69b002",
+      "checked_at": "2026-12-10",
+      "references": [
+        "content/resources/2026-11-30-01-50-24-sn12-1-ja.md",
+        "content/resources/2026-11-30-01-50-24-sn12-2-ja.md",
+        "content/resources/2026-11-30-01-50-24-sn12-10-ja.md",
+        "content/resources/2026-11-30-01-50-24-sn12-15-ja.md"
+      ]
     },
     "content/notes/2026-11-06-11-59-55-d.md": {
       "checked_sha": "d357c307a5e4dec5e14ab7519254fce607396841",
@@ -200,6 +207,30 @@
       "checked_sha": "3a4fc870cc3d600a4dab6caa2e71ca362d41c881",
       "checked_at": "2026-12-05",
       "references": []
+    },
+    "content/ledger/2026-12-05-02-22-07-sn56精読.md": {
+      "checked_sha": "9644b24cb5b7fba1031648aefa160110b2ecdf9c",
+      "checked_at": "2026-12-10",
+      "references": []
+    },
+    "content/ledger/2026-12-07-00-50-45-リンクレジスタ.md": {
+      "checked_sha": "ef73475a09ed39abd92db8deb0003698a4f3d39e",
+      "checked_at": "2026-12-10",
+      "references": [
+        "content/ledger/2026-12-07-10-47-00-custom-cpu-isa.md"
+      ]
+    },
+    "content/ledger/2026-12-07-10-47-00-custom-cpu-isa.md": {
+      "checked_sha": "18687a77e122c60923bab09a0e2e90747b016da2",
+      "checked_at": "2026-12-10",
+      "references": []
+    },
+    "content/ledger/2026-12-08-04-41-06-sn22-1精読.md": {
+      "checked_sha": "937f12d662e7617a1a7bf48b4131f34a7d92568b",
+      "checked_at": "2026-12-10",
+      "references": [
+        "content/ledger/2026-11-29-20-41-24-sn121-122-1210.md"
+      ]
     }
   },
   "items": {
@@ -480,42 +511,15 @@
         "content/resources/2026-11-30-01-50-24-sn12-15-ja.md": "9d435d2d4abcfe077f07aa12140f3c27e3fee746",
         "content/resources/2026-11-30-01-50-24-sn12-2-ja.md": "3a4fc870cc3d600a4dab6caa2e71ca362d41c881"
       },
-      "checked_count": 0,
-      "pending": [
-        "content/ledger/2026-11-06-11-23-33-1.md",
-        "content/ledger/2026-11-07-21-09-39-16bit-board.md",
-        "content/ledger/2026-11-07-21-25-20-dp.md",
-        "content/ledger/2026-11-20-16-43-11-.md",
-        "content/ledger/2026-11-07-16-09-33-.md",
-        "content/ledger/2026-11-07-16-16-17-mn26.md",
-        "content/ledger/2026-11-07-20-33-46-.md",
-        "content/ledger/2026-11-07-20-44-07-max-min.md",
-        "content/ledger/2026-11-07-23-26-43-xornand.md",
-        "content/ledger/2026-11-16-08-33-44-sr.md",
-        "content/ledger/2026-11-16-09-44-49-d.md",
-        "content/ledger/2026-11-16-23-31-58-d.md",
-        "content/ledger/2026-11-17-03-21-01-.md",
-        "content/ledger/2026-11-19-14-08-01-exchange-gains.md",
-        "content/ledger/2026-11-19-14-08-02-money-origin-model.md",
-        "content/ledger/2026-11-19-14-08-03-demand-supply.md",
-        "content/ledger/2026-11-19-14-08-04-bank-credit.md",
-        "content/ledger/2026-11-19-14-08-05-productivity-distribution.md",
-        "content/ledger/2026-11-20-06-21-10-.md",
-        "content/ledger/2026-11-20-06-26-02-.md",
-        "content/ledger/2026-11-23-13-31-23-.md",
-        "content/ledger/2026-11-27-18-24-27-1.md",
-        "content/ledger/2026-11-29-20-41-24-sn121-122-1210.md",
-        "content/ledger/2026-12-05-02-22-07-sn56精読.md",
-        "content/ledger/2026-12-07-00-50-45-リンクレジスタ.md",
-        "content/ledger/2026-12-07-10-47-00-custom-cpu-isa.md",
-        "content/ledger/2026-12-08-04-41-06-sn22-1精読.md"
-      ],
+      "checked_count": 27,
+      "pending": [],
       "next_item_id": 12,
       "rules_sha": "37ff1e1bcfc3c5322d3b9286b2b8b2019dbe355f",
       "request_blocks": 6,
       "pending_requests": [
         "MN26の翻訳記事追加"
-      ]
+      ],
+      "deferred_rechecks": []
     }
   }
 }
