@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-16",
   "coverage": {
     "initial_rounds": [
       8,
@@ -9,7 +9,7 @@
     ],
     "note": "第8〜10回の会話で確認できた主要な評価事項を初期移行。全小問・第1〜7回の履歴は未移行。added_atは確認できた評価に基づく。第1〜9回の自信度は未指定。"
   },
-  "last_graded_round": 10,
+  "last_graded_round": 11,
   "mastered": [
     {
       "id": "assembler-two-pass",
@@ -218,6 +218,45 @@
       "confidence": "high",
       "misconception": false,
       "note": ""
+    },
+    {
+      "id": "assembler-word-address",
+      "topic": "命令長・ワードアドレス・分岐先の区別",
+      "added_at": "2026-12-16",
+      "last_question_at": "2026-12-15",
+      "last_assessed_at": "2026-12-16",
+      "last_round": 11,
+      "last_question": "2.B",
+      "last_result": "correct",
+      "confidence": "high",
+      "misconception": false,
+      "note": "可変長命令の開始アドレスを正しく算出"
+    },
+    {
+      "id": "bank-deposit-total",
+      "topic": "融資・送金・返済による銀行部門の顧客預金総額",
+      "added_at": "2026-12-16",
+      "last_question_at": "2026-12-15",
+      "last_assessed_at": "2026-12-16",
+      "last_round": 11,
+      "last_question": "1.2",
+      "last_result": "correct",
+      "confidence": "high",
+      "misconception": false,
+      "note": "銀行間送金による顧客預金総額の不変を確認"
+    },
+    {
+      "id": "self-measurement-noninjective",
+      "topic": "観測写像が非単射なら全状態を復元する左逆写像が存在しないことの証明",
+      "added_at": "2026-12-16",
+      "last_question_at": "2026-12-15",
+      "last_assessed_at": "2026-12-16",
+      "last_round": 11,
+      "last_question": "4.1",
+      "last_result": "correct",
+      "confidence": "high",
+      "misconception": false,
+      "note": ""
     }
   ],
   "review": [
@@ -238,40 +277,27 @@
       "id": "anaximander-apeiron",
       "topic": "アナクシマンドロスのアペイロンの意味",
       "added_at": "2026-11-29",
-      "last_question_at": "2026-11-24",
-      "last_assessed_at": "2026-11-29",
-      "last_round": 8,
-      "last_question": "4",
+      "last_question_at": "2026-12-15",
+      "last_assessed_at": "2026-12-16",
+      "last_round": 11,
+      "last_question": "5.1",
       "last_result": "unanswered",
-      "confidence": null,
+      "confidence": "low",
       "misconception": false,
-      "note": "名称は正答、意味は未回答"
-    },
-    {
-      "id": "assembler-word-address",
-      "topic": "命令長・ワードアドレス・分岐先の区別",
-      "added_at": "2026-11-29",
-      "last_question_at": "2026-11-24",
-      "last_assessed_at": "2026-11-29",
-      "last_round": 8,
-      "last_question": "3.1,3.4",
-      "last_result": "partial",
-      "confidence": null,
-      "misconception": true,
-      "note": ""
+      "note": "無限定なものと万物の根源"
     },
     {
       "id": "bank-interbank-settlement",
       "topic": "銀行間送金に伴う決済資産と貸付金の区別",
       "added_at": "2026-11-29",
-      "last_question_at": "2026-12-08",
-      "last_assessed_at": "2026-12-09",
-      "last_round": 10,
-      "last_question": "3",
-      "last_result": "incorrect",
+      "last_question_at": "2026-12-15",
+      "last_assessed_at": "2026-12-16",
+      "last_round": 11,
+      "last_question": "1.1",
+      "last_result": "correct",
       "confidence": "low",
-      "misconception": true,
-      "note": "中央銀行当座預金の増減、貸付金は不変"
+      "misconception": false,
+      "note": "振込に伴う中央銀行当座預金と顧客預金の増減は正確"
     },
     {
       "id": "buddhist-middle-ways",
@@ -290,14 +316,14 @@
       "id": "democritus-atomism",
       "topic": "デモクリトスの原子論の内容",
       "added_at": "2026-11-29",
-      "last_question_at": "2026-11-24",
-      "last_assessed_at": "2026-11-29",
-      "last_round": 8,
-      "last_question": "4",
-      "last_result": "unanswered",
-      "confidence": null,
+      "last_question_at": "2026-12-15",
+      "last_assessed_at": "2026-12-16",
+      "last_round": 11,
+      "last_question": "5.2",
+      "last_result": "partial",
+      "confidence": "low",
       "misconception": false,
-      "note": "名称は正答、内容は未回答"
+      "note": "原子の不可分性は正解。空虚と原子の運動・再配置による変化を補う"
     },
     {
       "id": "heraclitus-logos",
@@ -365,19 +391,6 @@
       "note": ""
     },
     {
-      "id": "bank-deposit-total",
-      "topic": "融資・送金・返済による銀行部門の顧客預金総額",
-      "added_at": "2026-12-09",
-      "last_question_at": "2026-12-08",
-      "last_assessed_at": "2026-12-09",
-      "last_round": 10,
-      "last_question": "3",
-      "last_result": "correct",
-      "confidence": "low",
-      "misconception": false,
-      "note": ""
-    },
-    {
       "id": "bank-loan-creation",
       "topic": "貸出による預金創造と貸借対照表",
       "added_at": "2026-12-09",
@@ -407,14 +420,14 @@
       "id": "buddhist-four-truths-cessation",
       "topic": "滅諦の渇愛の止滅と縁起の止滅系列",
       "added_at": "2026-12-09",
-      "last_question_at": "2026-12-08",
-      "last_assessed_at": "2026-12-09",
-      "last_round": 10,
-      "last_question": "4.2",
+      "last_question_at": "2026-12-15",
+      "last_assessed_at": "2026-12-16",
+      "last_round": 11,
+      "last_question": "3.1,3.2",
       "last_result": "partial",
       "confidence": "high",
       "misconception": false,
-      "note": "無明の止滅による説明は妥当。四諦の直接の定義を補う"
+      "note": "滅諦の定義は正解。愛の止滅から取以降の止滅への接続を確認"
     },
     {
       "id": "buddhist-four-truths-dukkha",
@@ -433,27 +446,27 @@
       "id": "buddhist-four-truths-origin",
       "topic": "集諦の渇愛と十二支縁起の関係",
       "added_at": "2026-12-09",
-      "last_question_at": "2026-12-08",
-      "last_assessed_at": "2026-12-09",
-      "last_round": 10,
-      "last_question": "4.2",
+      "last_question_at": "2026-12-15",
+      "last_assessed_at": "2026-12-16",
+      "last_round": 11,
+      "last_question": "3.1,3.2",
       "last_result": "partial",
       "confidence": "high",
-      "misconception": true,
-      "note": "老死を原因とする説明を修正、渇愛を明示"
+      "misconception": false,
+      "note": "集諦の定義と系列は正解。愛から取を経て苦が生じる関係を明示する"
     },
     {
       "id": "cpu-halt-loop",
       "topic": "命令の実行停止とPCが変化しないループの区別",
       "added_at": "2026-12-09",
-      "last_question_at": "2026-12-08",
-      "last_assessed_at": "2026-12-09",
-      "last_round": 10,
-      "last_question": "2.2",
+      "last_question_at": "2026-12-15",
+      "last_assessed_at": "2026-12-16",
+      "last_round": 11,
+      "last_question": "2.A",
       "last_result": "partial",
       "confidence": "high",
       "misconception": true,
-      "note": "HLT未到達は正解。RETを繰り返すことと停止を区別"
+      "note": "観測方法は実装によるが、指定された実行停止と自己分岐の違いは確定する"
     },
     {
       "id": "dp-containing-implementation",
@@ -467,6 +480,32 @@
       "confidence": "low",
       "misconception": false,
       "note": "実装・テストは正解だが自信度が低い"
+    },
+    {
+      "id": "bank-net-settlement",
+      "topic": "銀行間の相殺と純決済額",
+      "added_at": "2026-12-16",
+      "last_question_at": "2026-12-15",
+      "last_assessed_at": "2026-12-16",
+      "last_round": 11,
+      "last_question": "1.3",
+      "last_result": "correct",
+      "confidence": "low",
+      "misconception": false,
+      "note": "相殺後の支払方向と金額は正確"
+    },
+    {
+      "id": "self-measurement-partial-recovery",
+      "topic": "全状態の復元不能と個別の状態の識別可能性の区別",
+      "added_at": "2026-12-16",
+      "last_question_at": "2026-12-15",
+      "last_assessed_at": "2026-12-16",
+      "last_round": 11,
+      "last_question": "4.2",
+      "last_result": "partial",
+      "confidence": "low",
+      "misconception": false,
+      "note": "結論は正解。一部の状態を一意に特定できる例で根拠を示す"
     }
   ]
 }
