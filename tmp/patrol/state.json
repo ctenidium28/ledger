@@ -134,8 +134,8 @@
       "references": []
     },
     "content/ledger/2026-11-29-20-41-24-sn121-122-1210.md": {
-      "checked_sha": "f5c27a80621c5a531bd725953a6dd4e3eb69b002",
-      "checked_at": "2026-12-10",
+      "checked_sha": "60111062a7e554b805f2f62cfe3f7a86f960929e",
+      "checked_at": "2026-12-17",
       "references": [
         "content/resources/2026-11-30-01-50-24-sn12-1-ja.md",
         "content/resources/2026-11-30-01-50-24-sn12-2-ja.md",
@@ -215,19 +215,19 @@
     },
     "content/ledger/2026-12-07-00-50-45-リンクレジスタ.md": {
       "checked_sha": "ef73475a09ed39abd92db8deb0003698a4f3d39e",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-17",
       "references": [
         "content/ledger/2026-12-07-10-47-00-custom-cpu-isa.md"
       ]
     },
     "content/ledger/2026-12-07-10-47-00-custom-cpu-isa.md": {
-      "checked_sha": "18687a77e122c60923bab09a0e2e90747b016da2",
-      "checked_at": "2026-12-10",
+      "checked_sha": "e08f07bc6fcc40259e3764189d4c8de917fc9ce7",
+      "checked_at": "2026-12-17",
       "references": []
     },
     "content/ledger/2026-12-08-04-41-06-sn22-1精読.md": {
-      "checked_sha": "937f12d662e7617a1a7bf48b4131f34a7d92568b",
-      "checked_at": "2026-12-10",
+      "checked_sha": "70d69a436e7a5156df7f0f66ceb91353fda1592e",
+      "checked_at": "2026-12-17",
       "references": [
         "content/ledger/2026-11-29-20-41-24-sn121-122-1210.md"
       ]
@@ -236,6 +236,43 @@
       "checked_at": "2026-12-10",
       "checked_sha": "2a78c544dd264072eac907e33695f748f69e7a69",
       "references": []
+    },
+    "content/ledger/2026-12-10-02-24-48-再帰関数のアセンブリによる実装.md": {
+      "checked_sha": "3bf16939b25292b242e221a0a561db6b23d71f85",
+      "checked_at": "2026-12-17",
+      "references": []
+    },
+    "content/ledger/2026-12-11-08-54-53-nandtocpuを振り返って.md": {
+      "checked_sha": "b57c9392867b969f01dabd2a81e7cea9988e418d",
+      "checked_at": "2026-12-17",
+      "references": [
+        "content/ledger/2026-11-17-03-21-01-.md"
+      ]
+    },
+    "content/notes/2026-12-10-23-51-46-cpu再構築.md": {
+      "checked_sha": "f71c65b5e2ccb995a727c444fd1ffc956b432a23",
+      "checked_at": "2026-12-17",
+      "references": []
+    },
+    "content/notes/2026-12-13-07-57-08-アドレッシングモード.md": {
+      "checked_sha": "701fbafa4d3da2cb3be4467bea919e5a150bd163",
+      "checked_at": "2026-12-17",
+      "references": [
+        "content/notes/2026-12-10-23-51-46-cpu再構築.md",
+        "content/ledger/2026-12-07-10-47-00-custom-cpu-isa.md"
+      ]
+    },
+    "content/notes/2026-12-14-10-14-32-新自作cpu仕様書-メモ.md": {
+      "checked_sha": "2712ea56879e49d1a065cd50dd0a91b93a4e0602",
+      "checked_at": "2026-12-17",
+      "references": []
+    },
+    "content/notes/2026-12-16-06-24-48-複雑性に関する考察.md": {
+      "checked_sha": "200fb26e2ce43d6c821f1224a26cdf2dbf6ba17e",
+      "checked_at": "2026-12-17",
+      "references": [
+        "content/ledger/2026-11-16-08-33-44-sr.md"
+      ]
     }
   },
   "items": {
@@ -448,7 +485,8 @@
       "source": "tmp/patrol/2026-12-17.md",
       "anchor": "巡回未完了（実行中）",
       "found_sha": "95cf82e5e9e2d74ca6b6c1b35e84a4ecc024f248",
-      "resolved_at": null
+      "resolved_at": "2026-12-17",
+      "resolution": "検査と依頼判定を完了"
     },
     "tmp/patrol/2026-12-17.md#02": {
       "status": "OK",
@@ -613,7 +651,7 @@
       "checked_new_resource": 1
     },
     "2026-12-17": {
-      "status": "in_progress",
+      "status": "completed",
       "start_head": "95cf82e5e9e2d74ca6b6c1b35e84a4ecc024f248",
       "targets": {
         "content/ledger/2026-11-06-11-23-33-1.md": "38f6e473860bae4e710e4eab133144d4ae107ba2",
@@ -666,22 +704,17 @@
         "content/resources/2026-11-30-01-50-24-sn12-2-ja.md": "3a4fc870cc3d600a4dab6caa2e71ca362d41c881",
         "content/resources/2026-12-10-09-00-00-mn26-ja.md": "2a78c544dd264072eac907e33695f748f69e7a69"
       },
-      "checked_count": 0,
-      "pending": [
-        "content/ledger/2026-11-29-20-41-24-sn121-122-1210.md",
-        "content/ledger/2026-12-07-10-47-00-custom-cpu-isa.md",
-        "content/ledger/2026-12-10-02-24-48-再帰関数のアセンブリによる実装.md",
-        "content/ledger/2026-12-11-08-54-53-nandtocpuを振り返って.md",
-        "content/notes/2026-12-10-23-51-46-cpu再構築.md",
-        "content/notes/2026-12-13-07-57-08-アドレッシングモード.md",
-        "content/notes/2026-12-14-10-14-32-新自作cpu仕様書-メモ.md",
-        "content/notes/2026-12-16-06-24-48-複雑性に関する考察.md",
-        "content/ledger/2026-12-08-04-41-06-sn22-1精読.md",
-        "content/ledger/2026-12-07-00-50-45-リンクレジスタ.md"
-      ],
+      "checked_count": 10,
+      "pending": [],
       "next_item_id": 7,
       "rules_sha": "37ff1e1bcfc3c5322d3b9286b2b8b2019dbe355f",
-      "request_blocks": 2
+      "request_blocks": 2,
+      "inventory_at_finish": 49,
+      "open_items": [
+        "tmp/patrol/2026-12-17.md#05",
+        "tmp/patrol/2026-12-17.md#06"
+      ],
+      "deferred_rechecks": []
     }
   }
 }
