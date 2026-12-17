@@ -467,6 +467,34 @@
       "processed_approvals": [],
       "resolved_at": "2026-12-17",
       "approval": "tmp/patrol/2026-12-10.md#11"
+    },
+    "tmp/patrol/2026-12-17.md#04": {
+      "status": "OK",
+      "source": "content/notes/2026-12-14-10-14-32-新自作cpu仕様書-メモ.md",
+      "anchor": "最上段の項目名以外のすべての欄をコードブロックで囲む",
+      "found_sha": "1bf1b5204dba23f960a46ffc038f83c2f0c0e519",
+      "processed_approvals": [],
+      "resolved_at": "2026-12-17"
+    },
+    "tmp/patrol/2026-12-17.md#05": {
+      "status": "NG",
+      "source": "tmp/patrol/requests.md",
+      "anchor": "台帳内記事\"NANDtoCPUを振り返って\"を学習ノートに移動する",
+      "found_sha": "993a99857cb35a93beb1296a8e4ec8b8a44d6650",
+      "processed_approvals": [],
+      "resolved_at": null,
+      "references": [
+        "content/ledger/2026-12-11-08-54-53-nandtocpuを振り返って.md"
+      ]
+    },
+    "tmp/patrol/2026-12-17.md#06": {
+      "status": "FIX",
+      "source": "content/notes/2026-12-16-06-24-48-複雑性に関する考察.md",
+      "anchor": "有限オートマンであれば",
+      "found_sha": "200fb26e2ce43d6c821f1224a26cdf2dbf6ba17e",
+      "processed_approvals": [],
+      "resolved_at": null,
+      "proposal": "「複雑性に関する考察」の「閉集合性」で、「有限オートマン」を、後段と同じ「有限オートマトン」に修正する案。"
     }
   },
   "runs": {
@@ -651,9 +679,9 @@
         "content/ledger/2026-12-08-04-41-06-sn22-1精読.md",
         "content/ledger/2026-12-07-00-50-45-リンクレジスタ.md"
       ],
-      "next_item_id": 4,
+      "next_item_id": 7,
       "rules_sha": "37ff1e1bcfc3c5322d3b9286b2b8b2019dbe355f",
-      "request_blocks": 1
+      "request_blocks": 2
     }
   }
 }
