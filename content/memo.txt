@@ -174,3 +174,7 @@ SN12再考
 仏教理解度確認
 
 bloggerの"学習方針"、明文化・すり合わせ
+
+
+
+gcc -std=c17 -Wall -Wextra -pedantic -g main.c -o main.exe
