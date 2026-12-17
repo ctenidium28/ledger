@@ -2,617 +2,705 @@
   "version": 2,
   "nodes": [
     {
-      "id": "a-8d881690bd3eaa4f6c9917d3",
       "article": "ledger/2026-11-06-11-23-33-1",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-8d881690bd3eaa4f6c9917d3",
       "label": "自己言及",
-      "x": 1800,
-      "y": 1160
+      "description": "",
+      "x": 2570.6087646484375,
+      "y": 113.16170501708984,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-1edfc8db5e2f78b9dc8f95f1",
       "article": "ledger/2026-11-07-16-09-33-",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-1edfc8db5e2f78b9dc8f95f1",
       "label": "ジャイナ教",
-      "x": 1370,
-      "y": 151
+      "description": "",
+      "x": 490.6054382324219,
+      "y": 326.3513412475586,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-4c00d391ef9d2b6b84d1011b",
       "article": "ledger/2026-11-07-16-16-17-mn26",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-4c00d391ef9d2b6b84d1011b",
       "label": "MN26 聖求経",
-      "x": 1120,
-      "y": 490
+      "description": "",
+      "x": 760.6178207397461,
+      "y": 441.92423248291016,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-34ade781b86ba2895e4febd3",
       "article": "ledger/2026-11-07-16-24-01-",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-34ade781b86ba2895e4febd3",
       "label": "アニミズムと屈葬",
-      "x": 1800,
-      "y": 1050
+      "description": "",
+      "x": 352.88177490234375,
+      "y": -12.406450271606445,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-be0a9174ebc8f6bce132b3ff",
       "article": "ledger/2026-11-07-20-33-46-",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-be0a9174ebc8f6bce132b3ff",
       "label": "等比数列の和の公式とビット演算",
-      "x": 260,
-      "y": 905
+      "description": "",
+      "x": 1400.8627319335938,
+      "y": -1344.3917427062988,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-acc31f155c15336a24e3150e",
       "article": "ledger/2026-11-07-20-44-07-max-min",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-acc31f155c15336a24e3150e",
       "label": "max, minをビット演算で実現する",
-      "x": 260,
-      "y": 982
+      "description": "",
+      "x": 1413.8438720703125,
+      "y": -1141.237506866455,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-bf026fef740c5a1d16a287c5",
       "article": "ledger/2026-11-07-21-09-39-16bit-board",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-bf026fef740c5a1d16a287c5",
       "label": "16bit-board上の行列転置",
-      "x": 260,
-      "y": 1059
+      "description": "",
+      "x": 1374.7886352539062,
+      "y": -1253.951374053955,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-6826e7c274ff95315044abc0",
       "article": "ledger/2026-11-07-21-25-20-dp",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-6826e7c274ff95315044abc0",
       "label": "部分列DP",
-      "x": 645,
-      "y": 980
+      "description": "",
+      "x": 1719.2235107421875,
+      "y": -1299.6001777648926,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-f06b1ef8c284b6a1c1faa68d",
       "article": "ledger/2026-11-07-23-26-43-xornand",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-f06b1ef8c284b6a1c1faa68d",
       "label": "XOR回路のNANDゲート最小化",
-      "x": 278,
-      "y": 606
+      "description": "",
+      "x": 2039.550537109375,
+      "y": -1302.5801887512207,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-167cca03f8107dd875e55f12",
       "article": "ledger/2026-11-16-08-33-44-sr",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-167cca03f8107dd875e55f12",
       "label": "SRラッチ",
-      "x": 680,
-      "y": 330
+      "description": "",
+      "x": 2431.4732666015625,
+      "y": -1321.9854316711426,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-eefd97e8a8c5e8741efaafde",
       "article": "ledger/2026-11-16-09-44-49-d",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-eefd97e8a8c5e8741efaafde",
       "label": "Dラッチ",
-      "x": 145,
-      "y": 330
+      "description": "",
+      "x": 2424.154541015625,
+      "y": -1255.9415473937988,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-759ec2b1d1b1116497e93e48",
       "article": "ledger/2026-11-16-23-31-58-d",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-759ec2b1d1b1116497e93e48",
       "label": "Dフリップフロップ",
-      "x": 405,
-      "y": 330
+      "description": "",
+      "x": 2477.5667724609375,
+      "y": -1179.77534866333,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-d216293747ae033ae8c99227",
       "article": "ledger/2026-11-17-03-21-01-",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-d216293747ae033ae8c99227",
       "label": "レジスタ",
-      "x": 405,
-      "y": 240
+      "description": "",
+      "x": 2425.234130859375,
+      "y": -1093.8516426086426,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-d4bc2c836b3deeffc1851fe8",
       "article": "ledger/2026-11-19-14-08-01-exchange-gains",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-d4bc2c836b3deeffc1851fe8",
       "label": "交換の利益と価値の区別",
-      "x": 1870,
-      "y": 155
+      "description": "",
+      "x": 3290.59130859375,
+      "y": -1341.3891944885254,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-5d951bfb14b3168479a97454",
       "article": "ledger/2026-11-19-14-08-02-money-origin-model",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-5d951bfb14b3168479a97454",
       "label": "物々交換から貨幣を構成する",
-      "x": 2210,
-      "y": 155
+      "description": "",
+      "x": 3306.5810546875,
+      "y": -1261.374423980713,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-e07bc3094900cd7225300986",
       "article": "ledger/2026-11-19-14-08-03-demand-supply",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-e07bc3094900cd7225300986",
       "label": "需要と供給を個々の取引から構成する",
-      "x": 2040,
-      "y": 329
+      "description": "",
+      "x": 3725.33154296875,
+      "y": -1264.1972999572754,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-97accc50a90c2a25c430bf39",
       "article": "ledger/2026-11-19-14-08-04-bank-credit",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-97accc50a90c2a25c430bf39",
       "label": "銀行と信用創造",
-      "x": 2210,
-      "y": 240
+      "description": "",
+      "x": 3250.2744140625,
+      "y": -1161.5569190979004,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-63c493d731e5bd78d276d277",
       "article": "ledger/2026-11-19-14-08-05-productivity-distribution",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-63c493d731e5bd78d276d277",
       "label": "生産性と付加価値、所得分配",
-      "x": 1870,
-      "y": 240
+      "description": "",
+      "x": 3310.34814453125,
+      "y": -1060.797519683838,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-ea9c4a03e0bab7cab37ca997",
       "article": "ledger/2026-11-20-06-21-10-",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-ea9c4a03e0bab7cab37ca997",
       "label": "ヴェーダからウパニシャッドへ",
-      "x": 1265,
-      "y": 217
+      "description": "",
+      "x": 590.0523986816406,
+      "y": 231.3526840209961,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-763dbc22a2db1207acd6310a",
       "article": "ledger/2026-11-20-06-26-02-",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-763dbc22a2db1207acd6310a",
       "label": "ヴェーダ時代",
-      "x": 1070,
-      "y": 151
+      "description": "",
+      "x": 506.9150695800781,
+      "y": 151.9971466064453,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-acc6ce51a248c4ccb7df2e3c",
       "article": "ledger/2026-11-20-16-43-11-",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-acc6ce51a248c4ccb7df2e3c",
       "label": "一切皆苦、三苦、戯論",
-      "x": 1120,
-      "y": 400
+      "description": "",
+      "x": 760.6178207397461,
+      "y": 351.92423248291016,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-39b2a9b4e2d0ce90cbd5241f",
       "article": "ledger/2026-11-21-15-18-42-breuer",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-39b2a9b4e2d0ce90cbd5241f",
       "label": "Breuerの定理",
-      "x": 2070,
-      "y": 1050
+      "description": "",
+      "x": 2426.483154296875,
+      "y": 839.0632934570312,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-a67973e8bf6e6d66ef26bd3b",
       "article": "ledger/2026-11-23-13-31-23-",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-a67973e8bf6e6d66ef26bd3b",
       "label": "負数をビットで表現する / キャリー・ボロー",
-      "x": 396,
-      "y": 770
+      "description": "",
+      "x": 2097.4820556640625,
+      "y": -1215.6145210266113,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-138e02eaf254f1c99a4d83be",
       "article": "ledger/2026-11-27-18-24-27-1",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-138e02eaf254f1c99a4d83be",
       "label": "ヘラクレイトス",
-      "x": 1110,
-      "y": 965
+      "description": "",
+      "x": -426.1257553100586,
+      "y": 171.05032348632812,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-8ece9b0818efd7f02d0e6616",
       "article": "ledger/2026-11-29-20-41-24-sn121-122-1210",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-8ece9b0818efd7f02d0e6616",
       "label": "SN12.1, 2, 10, 15の精読・解釈",
-      "x": 1240,
-      "y": 756
+      "description": "",
+      "x": 880.6178207397461,
+      "y": 707.9242324829102,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-a2e3bb0fa5a453ad6c2ab6a0",
       "article": "ledger/2026-12-05-02-22-07-sn56精読",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-a2e3bb0fa5a453ad6c2ab6a0",
       "label": "SN56精読",
-      "x": 1410,
-      "y": 400
+      "description": "",
+      "x": 1164.2190170288086,
+      "y": 404.27957916259766,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-7619e6791dd344568f80947a",
       "article": "ledger/2026-12-07-00-50-45-リンクレジスタ",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-7619e6791dd344568f80947a",
       "label": "リンクレジスタ",
-      "x": 188,
-      "y": 516
+      "description": "",
+      "x": 2459.81494140625,
+      "y": -935.7204170227051,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-9848560e06c8218bbfbeec5b",
       "article": "ledger/2026-12-07-10-47-00-custom-cpu-isa",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-9848560e06c8218bbfbeec5b",
       "label": "自作CPU・アセンブラ仕様書",
-      "x": 550,
-      "y": 516
+      "description": "",
+      "x": 2455.483154296875,
+      "y": -757.0847969055176,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-66f04b9e89f7f67856d8bad5",
       "article": "ledger/2026-12-08-04-41-06-sn22-1精読",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-66f04b9e89f7f67856d8bad5",
       "label": "SN22.1, 5精読",
-      "x": 1240,
-      "y": 658
+      "description": "",
+      "x": 880.6178207397461,
+      "y": 609.9242324829102,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-e6959d233c4312fa96db1b1b",
       "article": "ledger/2026-12-10-02-24-48-再帰関数のアセンブリによる実装",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#56D364",
+      "id": "a-e6959d233c4312fa96db1b1b",
       "label": "再帰関数のアセンブリによる実装",
-      "x": 307,
-      "y": 686
-    },
-    {
-      "id": "a-e64023a3fbe7261e5bbd7f9a",
-      "article": "ledger/2026-12-11-08-54-53-nandtocpuを振り返って",
-      "size": 150,
       "description": "",
-      "missing": false,
-      "color": "#56D364",
-      "label": "NANDtoCPUを振り返って",
-      "x": 225,
-      "y": 150
+      "x": 2545.8975830078125,
+      "y": -853.920337677002,
+      "size": 150,
+      "color": "#56D364"
     },
     {
-      "id": "a-b637e1fe7f7b200bc4656b48",
       "article": "notes/2026-11-06-11-59-55-d",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#58A6FF",
+      "id": "a-b637e1fe7f7b200bc4656b48",
       "label": "社会と経済",
-      "x": 1740,
-      "y": 444
+      "description": "",
+      "x": 4091.746826171875,
+      "y": -1352.656650543213,
+      "size": 150,
+      "color": "#58A6FF"
     },
     {
-      "id": "a-81c80892edb83e35d22b2fe0",
       "article": "notes/2026-11-18-08-58-29-2",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#58A6FF",
+      "id": "a-81c80892edb83e35d22b2fe0",
       "label": "社会と経済2",
-      "x": 1940,
-      "y": 444
+      "description": "",
+      "x": 4091.571533203125,
+      "y": -1265.450351715088,
+      "size": 150,
+      "color": "#58A6FF"
     },
     {
-      "id": "a-182d84fca519757dd8109aa8",
       "article": "notes/2026-11-18-15-49-40-3",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#58A6FF",
+      "id": "a-182d84fca519757dd8109aa8",
       "label": "社会と経済3",
-      "x": 2140,
-      "y": 444
+      "description": "",
+      "x": 4091.21240234375,
+      "y": -1177.395664215088,
+      "size": 150,
+      "color": "#58A6FF"
     },
     {
-      "id": "a-c88bfd095fd30784ff9d8576",
       "article": "notes/2026-11-20-05-28-21-",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#58A6FF",
+      "id": "a-c88bfd095fd30784ff9d8576",
       "label": "観測と確率",
-      "x": 2070,
-      "y": 1160
+      "description": "",
+      "x": 2433.514404296875,
+      "y": 901.9540405273438,
+      "size": 150,
+      "color": "#58A6FF"
     },
     {
-      "id": "a-80f5d83da7a1652a67727afe",
       "article": "notes/2026-11-26-18-47-50-",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#58A6FF",
+      "id": "a-80f5d83da7a1652a67727afe",
       "label": "ヘラクレイトス",
-      "x": 1420,
-      "y": 965
+      "description": "",
+      "x": -436.1847496032715,
+      "y": 236.24757385253906,
+      "size": 150,
+      "color": "#58A6FF"
     },
     {
-      "id": "a-a2c892e983321264f496a6a1",
       "article": "notes/2026-12-01-15-40-21-条文形式の決済",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#58A6FF",
+      "id": "a-a2c892e983321264f496a6a1",
       "label": "条文形式の決済",
-      "x": 2250,
-      "y": 510
+      "description": "",
+      "x": 3871.30908203125,
+      "y": -1336.083408355713,
+      "size": 150,
+      "color": "#58A6FF"
     },
     {
-      "id": "a-340702ad5b79e7fa2fafb655",
       "article": "notes/2026-12-10-23-51-46-cpu再構築",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#58A6FF",
+      "id": "a-340702ad5b79e7fa2fafb655",
       "label": "CPU再構築",
-      "x": 155,
-      "y": 424
+      "description": "",
+      "x": 2107.380859375,
+      "y": -659.596851348877,
+      "size": 150,
+      "color": "#58A6FF"
     },
     {
-      "id": "a-3114fa074178120918d50bc3",
       "article": "notes/2026-12-13-07-57-08-アドレッシングモード",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#58A6FF",
+      "id": "a-3114fa074178120918d50bc3",
       "label": "アドレッシングモードとデータパス",
-      "x": 550,
-      "y": 424
+      "description": "",
+      "x": 2556.428466796875,
+      "y": -1015.9080390930176,
+      "size": 150,
+      "color": "#58A6FF"
     },
     {
-      "id": "a-c77c82ef8040a9f3539b4cd1",
       "article": "notes/2026-12-14-10-14-32-新自作cpu仕様書-メモ",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#58A6FF",
+      "id": "a-c77c82ef8040a9f3539b4cd1",
       "label": "新自作CPU仕様書・メモ",
-      "x": 590,
-      "y": 606
+      "description": "",
+      "x": 2440.3697509765625,
+      "y": -665.8426704406738,
+      "size": 150,
+      "color": "#58A6FF"
     },
     {
-      "id": "a-8ebfedfa64c6a39d41609254",
       "article": "notes/2026-12-16-06-24-48-複雑性に関する考察",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#58A6FF",
+      "id": "a-8ebfedfa64c6a39d41609254",
       "label": "複雑性に関する考察",
-      "x": 677,
-      "y": 10
+      "description": "",
+      "x": 2971.2789916992188,
+      "y": -1230.5095319747925,
+      "size": 150,
+      "color": "#58A6FF"
     },
     {
-      "id": "a-951e99a8c79cf63f79738a4e",
       "article": "notes/2026-12-17-04-33-11-nandtocpuを振り返って",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#58A6FF",
+      "id": "a-951e99a8c79cf63f79738a4e",
       "label": "NANDtoCPUを振り返って",
-      "x": 585,
-      "y": 150
+      "description": "",
+      "x": 2078.645263671875,
+      "y": -756.7053108215332,
+      "size": 150,
+      "color": "#58A6FF"
     },
     {
-      "id": "a-3af090f8a646f3a8064cda6c",
       "article": "resources/2026-11-26-15-18-00-chandogya-upanishad-6",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#FFA657",
+      "id": "a-3af090f8a646f3a8064cda6c",
       "label": "チャーンドーギヤ・ウパニシャッド 第6章（日本語訳）",
-      "x": 420,
-      "y": 1190
+      "description": "",
+      "x": 1095.7409858703613,
+      "y": 234.25769805908203,
+      "size": 150,
+      "color": "#FFA657"
     },
     {
-      "id": "a-282ab9547e170f94446fb5b5",
       "article": "resources/2026-11-26-15-25-00-heraclitus-fragments-1",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#FFA657",
+      "id": "a-282ab9547e170f94446fb5b5",
       "label": "ヘラクレイトス断片集（日本語訳）1 — DK 22 B1–B67a",
-      "x": 1250,
-      "y": 1140
+      "description": "",
+      "x": -13.482889175415039,
+      "y": 174.1667938232422,
+      "size": 150,
+      "color": "#FFA657"
     },
     {
-      "id": "a-d3bf32cb075a8cf1719a3bf0",
       "article": "resources/2026-11-26-15-25-01-heraclitus-fragments-2",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#FFA657",
+      "id": "a-d3bf32cb075a8cf1719a3bf0",
       "label": "ヘラクレイトス断片集（日本語訳）2 — DK 22 B68–B139",
-      "x": 1250,
-      "y": 1212
+      "description": "",
+      "x": -6.568023681640625,
+      "y": 235.30062866210938,
+      "size": 150,
+      "color": "#FFA657"
     },
     {
-      "id": "a-ebc27e2d8799b11f33c14f65",
       "article": "resources/2026-11-30-01-50-24-sn12-1-ja",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#FFA657",
+      "id": "a-ebc27e2d8799b11f33c14f65",
       "label": "SN 12.1 縁起経（日本語訳）",
-      "x": 1850,
-      "y": 615
+      "description": "",
+      "x": 1490.617820739746,
+      "y": 566.9242324829102,
+      "size": 150,
+      "color": "#FFA657"
     },
     {
-      "id": "a-c003dbb7b8dcc6de9ec66d5f",
       "article": "resources/2026-11-30-01-50-24-sn12-10-ja",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#FFA657",
+      "id": "a-c003dbb7b8dcc6de9ec66d5f",
       "label": "SN 12.10 ゴータマ経（日本語訳）",
-      "x": 1850,
-      "y": 795
+      "description": "",
+      "x": 1490.617820739746,
+      "y": 746.9242324829102,
+      "size": 150,
+      "color": "#FFA657"
     },
     {
-      "id": "a-66105feb4aa2dff5611dba80",
       "article": "resources/2026-11-30-01-50-24-sn12-15-ja",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#FFA657",
+      "id": "a-66105feb4aa2dff5611dba80",
       "label": "SN 12.15 カッチャーナゴッタ経（迦旃延経・日本語訳）",
-      "x": 1950,
-      "y": 885
+      "description": "",
+      "x": 1590.617820739746,
+      "y": 836.9242324829102,
+      "size": 150,
+      "color": "#FFA657"
     },
     {
-      "id": "a-64d150bafded8100c01bbe5c",
       "article": "resources/2026-11-30-01-50-24-sn12-2-ja",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#FFA657",
+      "id": "a-64d150bafded8100c01bbe5c",
       "label": "SN 12.2 縁起分別経（日本語訳）",
-      "x": 1850,
-      "y": 705
+      "description": "",
+      "x": 1490.617820739746,
+      "y": 656.9242324829102,
+      "size": 150,
+      "color": "#FFA657"
     },
     {
-      "id": "a-3a6e8b5d41ea7a2d751bea7d",
       "article": "resources/2026-12-10-09-00-00-mn26-ja",
-      "size": 150,
-      "description": "",
       "missing": false,
-      "color": "#FFA657",
+      "id": "a-3a6e8b5d41ea7a2d751bea7d",
       "label": "MN 26 聖求経（罠の山の経・日本語訳）",
-      "x": 1228,
-      "y": 569
+      "description": "",
+      "x": 868.6178207397461,
+      "y": 520.9242324829102,
+      "size": 150,
+      "color": "#FFA657"
+    }
+  ],
+  "edges": [
+    {
+      "auto": true,
+      "id": "r-815ebb40d7bde19cb782a286",
+      "from": "a-d216293747ae033ae8c99227",
+      "to": "a-759ec2b1d1b1116497e93e48",
+      "type": "directed",
+      "label": "",
+      "waypoints": []
+    },
+    {
+      "auto": true,
+      "id": "r-c8fcdab5e2f455ff73a484a3",
+      "from": "a-97accc50a90c2a25c430bf39",
+      "to": "a-5d951bfb14b3168479a97454",
+      "type": "directed",
+      "label": "",
+      "waypoints": []
+    },
+    {
+      "auto": true,
+      "id": "r-932e295d5242e594a760dfc1",
+      "from": "a-acc6ce51a248c4ccb7df2e3c",
+      "to": "a-4c00d391ef9d2b6b84d1011b",
+      "type": "directed",
+      "label": "",
+      "waypoints": []
+    },
+    {
+      "auto": true,
+      "id": "r-f2ddd4f52dc140b4564d9893",
+      "from": "a-8ece9b0818efd7f02d0e6616",
+      "to": "a-ebc27e2d8799b11f33c14f65",
+      "type": "directed",
+      "label": "",
+      "waypoints": []
+    },
+    {
+      "auto": true,
+      "id": "r-32ba06e6dce28fa1e5f0c9f2",
+      "from": "a-8ece9b0818efd7f02d0e6616",
+      "to": "a-c003dbb7b8dcc6de9ec66d5f",
+      "type": "directed",
+      "label": "",
+      "waypoints": []
+    },
+    {
+      "auto": true,
+      "id": "r-3ea17870596ae08fd393a84a",
+      "from": "a-8ece9b0818efd7f02d0e6616",
+      "to": "a-66105feb4aa2dff5611dba80",
+      "type": "directed",
+      "label": "",
+      "waypoints": []
+    },
+    {
+      "auto": true,
+      "id": "r-8838c93a0182dedfc1c7ba82",
+      "from": "a-8ece9b0818efd7f02d0e6616",
+      "to": "a-64d150bafded8100c01bbe5c",
+      "type": "directed",
+      "label": "",
+      "waypoints": []
+    },
+    {
+      "auto": true,
+      "id": "r-f585de2b7f1ddf037b045f2f",
+      "from": "a-66f04b9e89f7f67856d8bad5",
+      "to": "a-8ece9b0818efd7f02d0e6616",
+      "type": "directed",
+      "label": "",
+      "waypoints": []
+    },
+    {
+      "auto": true,
+      "id": "r-d2f74ba2663aa62d198481ba",
+      "from": "a-3114fa074178120918d50bc3",
+      "to": "a-340702ad5b79e7fa2fafb655",
+      "type": "directed",
+      "label": "",
+      "waypoints": []
+    },
+    {
+      "auto": true,
+      "id": "r-c95efd7f05e7b282c860a7cf",
+      "from": "a-4c00d391ef9d2b6b84d1011b",
+      "to": "a-3a6e8b5d41ea7a2d751bea7d",
+      "type": "directed",
+      "label": "",
+      "waypoints": []
     }
   ],
   "groups": [
     {
-      "id": "g-61c0a3dc5fb0a05ee9880eb2",
       "path": "哲学",
+      "parentId": null,
+      "id": "g-61c0a3dc5fb0a05ee9880eb2",
       "name": "哲学",
-      "nodeIds": [],
       "color": "#758BB3",
-      "parentId": null
+      "nodeIds": []
     },
     {
-      "id": "g-044e821c88566c281fbd7835",
       "path": "計算機科学",
+      "parentId": null,
+      "id": "g-044e821c88566c281fbd7835",
       "name": "計算機科学",
+      "color": "#758BB3",
       "nodeIds": [
         "a-be0a9174ebc8f6bce132b3ff",
         "a-acc31f155c15336a24e3150e",
         "a-bf026fef740c5a1d16a287c5"
-      ],
-      "color": "#758BB3",
-      "parentId": null
+      ]
     },
     {
-      "id": "g-c6c32c46e781b18db96b639d",
       "path": "経済学",
+      "parentId": null,
+      "id": "g-c6c32c46e781b18db96b639d",
       "name": "経済学",
+      "color": "#758BB3",
       "nodeIds": [
         "a-d4bc2c836b3deeffc1851fe8",
         "a-5d951bfb14b3168479a97454",
         "a-e07bc3094900cd7225300986",
         "a-97accc50a90c2a25c430bf39",
-        "a-63c493d731e5bd78d276d277"
-      ],
-      "color": "#758BB3",
-      "parentId": null
+        "a-63c493d731e5bd78d276d277",
+        "a-b637e1fe7f7b200bc4656b48",
+        "a-81c80892edb83e35d22b2fe0",
+        "a-182d84fca519757dd8109aa8",
+        "a-a2c892e983321264f496a6a1"
+      ]
     },
     {
-      "id": "g-f3f0cfa956a6174373715acf",
       "path": "哲学/インド哲学",
+      "parentId": "g-61c0a3dc5fb0a05ee9880eb2",
+      "id": "g-f3f0cfa956a6174373715acf",
       "name": "インド哲学",
+      "color": "#758BB3",
       "nodeIds": [
         "a-1edfc8db5e2f78b9dc8f95f1",
         "a-ea9c4a03e0bab7cab37ca997",
-        "a-763dbc22a2db1207acd6310a"
-      ],
-      "color": "#758BB3",
-      "parentId": "g-61c0a3dc5fb0a05ee9880eb2"
+        "a-763dbc22a2db1207acd6310a",
+        "a-3af090f8a646f3a8064cda6c"
+      ]
     },
     {
-      "id": "g-38d1698163c539d01f22bbb3",
       "path": "計算機科学/競技プログラミング",
+      "parentId": "g-044e821c88566c281fbd7835",
+      "id": "g-38d1698163c539d01f22bbb3",
       "name": "競技プログラミング",
+      "color": "#758BB3",
       "nodeIds": [
         "a-6826e7c274ff95315044abc0"
-      ],
-      "color": "#758BB3",
-      "parentId": "g-044e821c88566c281fbd7835"
+      ]
     },
     {
-      "id": "g-08a03dd8182062d96a5849b3",
       "path": "計算機科学/NANDtoCPU",
+      "parentId": "g-044e821c88566c281fbd7835",
+      "id": "g-08a03dd8182062d96a5849b3",
       "name": "NANDtoCPU",
+      "color": "#758BB3",
       "nodeIds": [
         "a-f06b1ef8c284b6a1c1faa68d",
         "a-167cca03f8107dd875e55f12",
@@ -623,177 +711,51 @@
         "a-7619e6791dd344568f80947a",
         "a-9848560e06c8218bbfbeec5b",
         "a-e6959d233c4312fa96db1b1b",
-        "a-e64023a3fbe7261e5bbd7f9a",
         "a-340702ad5b79e7fa2fafb655",
         "a-3114fa074178120918d50bc3",
         "a-c77c82ef8040a9f3539b4cd1",
         "a-951e99a8c79cf63f79738a4e"
-      ],
-      "color": "#758BB3",
-      "parentId": "g-044e821c88566c281fbd7835"
+      ]
     },
     {
-      "id": "g-7c11299e9436cb358b658d42",
       "path": "哲学/西洋哲学",
+      "parentId": "g-61c0a3dc5fb0a05ee9880eb2",
+      "id": "g-7c11299e9436cb358b658d42",
       "name": "西洋哲学",
-      "nodeIds": [
-        "a-138e02eaf254f1c99a4d83be"
-      ],
       "color": "#758BB3",
-      "parentId": "g-61c0a3dc5fb0a05ee9880eb2"
+      "nodeIds": [
+        "a-138e02eaf254f1c99a4d83be",
+        "a-80f5d83da7a1652a67727afe",
+        "a-282ab9547e170f94446fb5b5",
+        "a-d3bf32cb075a8cf1719a3bf0"
+      ]
     },
     {
-      "id": "g-ea1e8707abd915b1939895e0",
       "path": "哲学/インド哲学/仏教",
+      "parentId": "g-f3f0cfa956a6174373715acf",
+      "id": "g-ea1e8707abd915b1939895e0",
       "name": "仏教",
+      "color": "#758BB3",
       "nodeIds": [
         "a-4c00d391ef9d2b6b84d1011b",
         "a-acc6ce51a248c4ccb7df2e3c",
         "a-8ece9b0818efd7f02d0e6616",
         "a-a2e3bb0fa5a453ad6c2ab6a0",
         "a-66f04b9e89f7f67856d8bad5",
+        "a-ebc27e2d8799b11f33c14f65",
+        "a-c003dbb7b8dcc6de9ec66d5f",
+        "a-66105feb4aa2dff5611dba80",
+        "a-64d150bafded8100c01bbe5c",
         "a-3a6e8b5d41ea7a2d751bea7d"
-      ],
-      "color": "#758BB3",
-      "parentId": "g-f3f0cfa956a6174373715acf"
+      ]
     }
   ],
-  "edges": [
-    {
-      "id": "r-815ebb40d7bde19cb782a286",
-      "from": "a-d216293747ae033ae8c99227",
-      "to": "a-759ec2b1d1b1116497e93e48",
-      "type": "directed",
-      "label": "",
-      "waypoints": [],
-      "auto": true
-    },
-    {
-      "id": "r-c8fcdab5e2f455ff73a484a3",
-      "from": "a-97accc50a90c2a25c430bf39",
-      "to": "a-5d951bfb14b3168479a97454",
-      "type": "directed",
-      "label": "",
-      "waypoints": [],
-      "auto": true
-    },
-    {
-      "id": "r-2d8dae2d2f08fa2a7e50f6aa",
-      "from": "a-63c493d731e5bd78d276d277",
-      "to": "a-d4bc2c836b3deeffc1851fe8",
-      "type": "directed",
-      "label": "",
-      "waypoints": [],
-      "auto": true
-    },
-    {
-      "id": "r-932e295d5242e594a760dfc1",
-      "from": "a-acc6ce51a248c4ccb7df2e3c",
-      "to": "a-4c00d391ef9d2b6b84d1011b",
-      "type": "directed",
-      "label": "",
-      "waypoints": [],
-      "auto": true
-    },
-    {
-      "id": "r-f2ddd4f52dc140b4564d9893",
-      "from": "a-8ece9b0818efd7f02d0e6616",
-      "to": "a-ebc27e2d8799b11f33c14f65",
-      "type": "directed",
-      "label": "",
-      "waypoints": [],
-      "auto": true
-    },
-    {
-      "id": "r-32ba06e6dce28fa1e5f0c9f2",
-      "from": "a-8ece9b0818efd7f02d0e6616",
-      "to": "a-c003dbb7b8dcc6de9ec66d5f",
-      "type": "directed",
-      "label": "",
-      "waypoints": [],
-      "auto": true
-    },
-    {
-      "id": "r-3ea17870596ae08fd393a84a",
-      "from": "a-8ece9b0818efd7f02d0e6616",
-      "to": "a-66105feb4aa2dff5611dba80",
-      "type": "directed",
-      "label": "",
-      "waypoints": [],
-      "auto": true
-    },
-    {
-      "id": "r-8838c93a0182dedfc1c7ba82",
-      "from": "a-8ece9b0818efd7f02d0e6616",
-      "to": "a-64d150bafded8100c01bbe5c",
-      "type": "directed",
-      "label": "",
-      "waypoints": [],
-      "auto": true
-    },
-    {
-      "id": "r-f65b69526a6278c27059a2ad",
-      "from": "a-7619e6791dd344568f80947a",
-      "to": "a-9848560e06c8218bbfbeec5b",
-      "type": "directed",
-      "label": "",
-      "waypoints": [],
-      "auto": true
-    },
-    {
-      "id": "r-f585de2b7f1ddf037b045f2f",
-      "from": "a-66f04b9e89f7f67856d8bad5",
-      "to": "a-8ece9b0818efd7f02d0e6616",
-      "type": "directed",
-      "label": "",
-      "waypoints": [],
-      "auto": true
-    },
-    {
-      "id": "r-25ef4b7432febcdd4061e40c",
-      "from": "a-e64023a3fbe7261e5bbd7f9a",
-      "to": "a-d216293747ae033ae8c99227",
-      "type": "directed",
-      "label": "",
-      "waypoints": [],
-      "auto": true
-    },
-    {
-      "id": "r-57117df3f3606c0759c3f24f",
-      "from": "a-3114fa074178120918d50bc3",
-      "to": "a-9848560e06c8218bbfbeec5b",
-      "type": "directed",
-      "label": "",
-      "waypoints": [],
-      "auto": true
-    },
-    {
-      "id": "r-d2f74ba2663aa62d198481ba",
-      "from": "a-3114fa074178120918d50bc3",
-      "to": "a-340702ad5b79e7fa2fafb655",
-      "type": "directed",
-      "label": "",
-      "waypoints": [],
-      "auto": true
-    },
-    {
-      "id": "r-618c9b2d1c3237c4ba89683a",
-      "from": "a-8ebfedfa64c6a39d41609254",
-      "to": "a-167cca03f8107dd875e55f12",
-      "type": "directed",
-      "label": "",
-      "waypoints": [],
-      "auto": true
-    },
-    {
-      "id": "r-3cfded0f11e99e077d66f36b",
-      "from": "a-951e99a8c79cf63f79738a4e",
-      "to": "a-d216293747ae033ae8c99227",
-      "type": "directed",
-      "label": "",
-      "waypoints": [],
-      "auto": true
-    }
-  ],
-  "deleted": []
+  "deleted": [
+    "a-e64023a3fbe7261e5bbd7f9a",
+    "r-3cfded0f11e99e077d66f36b",
+    "r-57117df3f3606c0759c3f24f",
+    "r-f65b69526a6278c27059a2ad",
+    "r-618c9b2d1c3237c4ba89683a",
+    "r-2d8dae2d2f08fa2a7e50f6aa"
+  ]
 }
