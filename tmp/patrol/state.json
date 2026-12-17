@@ -385,8 +385,15 @@
       "source": "content/ledger/2026-11-29-20-41-24-sn121-122-1210.md",
       "anchor": "__に\"MN ??\"または\"SN ??.??\"のような簡単な表記(増支部など他の資料であっても同様の表記)で該当する仏典を明記する。",
       "found_sha": "546e8a4567c06276c0c409849b14b82780a069ea",
-      "processed_approvals": [],
-      "resolved_at": null
+      "processed_approvals": [
+        {
+          "record": "tmp/patrol/2026-12-10.md",
+          "text": "08 MN14, 101の両方を追加",
+          "processed_at": "2026-12-17"
+        }
+      ],
+      "resolved_at": "2026-12-17",
+      "resolution": "「SN12.1, 2, 10, 15の精読・解釈」の該当文に MN14 と MN101 がすでに併記されていることを確認。"
     },
     "tmp/patrol/2026-12-10.md#09": {
       "status": "OK",
@@ -416,8 +423,15 @@
       "anchor": "五蘊が自己の中になる",
       "found_sha": "937f12d662e7617a1a7bf48b4131f34a7d92568b",
       "proposal": "「SN22.1, 5精読」の「五蘊と自己の混同」の箇条書きで、「五蘊が自己の中になる」を、直前の引用に対応する「五蘊が自己の中にある」に修正する案。",
-      "processed_approvals": [],
-      "resolved_at": null
+      "processed_approvals": [
+        {
+          "record": "tmp/patrol/2026-12-10.md",
+          "text": "11 承認",
+          "processed_at": "2026-12-17"
+        }
+      ],
+      "resolved_at": "2026-12-17",
+      "resolution": "「SN22.1, 5精読」の箇条書きで「五蘊が自己の中になる」を「五蘊が自己の中にある」に修正。"
     },
     "tmp/patrol/2026-12-10.md#12": {
       "status": "OK",
@@ -435,6 +449,24 @@
       "anchor": "巡回未完了（実行中）",
       "found_sha": "95cf82e5e9e2d74ca6b6c1b35e84a4ecc024f248",
       "resolved_at": null
+    },
+    "tmp/patrol/2026-12-17.md#02": {
+      "status": "OK",
+      "source": "content/ledger/2026-11-29-20-41-24-sn121-122-1210.md",
+      "anchor": "__に\"MN ??\"または\"SN ??.??\"のような簡単な表記(増支部など他の資料であっても同様の表記)で該当する仏典を明記する。",
+      "found_sha": "60111062a7e554b805f2f62cfe3f7a86f960929e",
+      "processed_approvals": [],
+      "resolved_at": "2026-12-17",
+      "approval": "tmp/patrol/2026-12-10.md#08"
+    },
+    "tmp/patrol/2026-12-17.md#03": {
+      "status": "OK",
+      "source": "content/ledger/2026-12-08-04-41-06-sn22-1精読.md",
+      "anchor": "五蘊が自己の中になる",
+      "found_sha": "937f12d662e7617a1a7bf48b4131f34a7d92568b",
+      "processed_approvals": [],
+      "resolved_at": "2026-12-17",
+      "approval": "tmp/patrol/2026-12-10.md#11"
     }
   },
   "runs": {
@@ -619,7 +651,7 @@
         "content/ledger/2026-12-08-04-41-06-sn22-1精読.md",
         "content/ledger/2026-12-07-00-50-45-リンクレジスタ.md"
       ],
-      "next_item_id": 2,
+      "next_item_id": 4,
       "rules_sha": "37ff1e1bcfc3c5322d3b9286b2b8b2019dbe355f",
       "request_blocks": 1
     }
