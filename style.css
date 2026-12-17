@@ -262,3 +262,19 @@ button { cursor: pointer; }
 
 /* Highlight.js の配色を既存のコードブロック背景・フォントと併用する。 */
 .article-body pre code.hljs { display: block; padding: 0; overflow: visible; background: transparent; color: #c9d1d9; }
+
+.history-axis { margin: 34px 0 0 82px; border-left: 2px solid #455466; }
+.history-month { position: relative; }
+.history-month h2 { position: sticky; width: fit-content; transform: translate(-80px, -6px); top: 16px; margin: 0; font-size: 14px; color: var(--muted); }
+.history-month::after { content: ""; position: absolute; left: -7px; bottom: 0; width: 12px; height: 2px; background: var(--muted); }
+.history-link { display: block; color: var(--text); font-size: 16px; line-height: 1.5; overflow-wrap: anywhere; }
+.history-month .history-link { position: absolute; left: 19px; right: 0; }
+.history-link:hover { color: var(--link); }
+.history-month .history-link::before { content: ""; position: absolute; left: -24px; top: 8px; width: 8px; height: 8px; border-radius: 50%; background: #56d364; box-shadow: 0 0 0 3px var(--panel); }
+.history-link:hover::before { background: var(--link); }
+.diagram { margin: 1.2em 0; }
+.diagram-scroll { overflow-x: auto; }
+.article-body .diagram img { max-width: none; margin: 0 auto 8px; }
+.diagram pre code { font-family: "Ledger Code Font", "Noto Sans Mono CJK JP", monospace; }
+.diagram summary { color: var(--muted); font-size: 14px; cursor: pointer; }
+.diagram .error-message { white-space: pre-wrap; }

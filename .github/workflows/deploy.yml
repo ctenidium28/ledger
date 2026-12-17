@@ -2,6 +2,16 @@ name: Publish knowledge ledger
 on:
   push:
     branches: [main]
+    paths:
+      - 'content/**'
+      - 'media/**'
+      - 'font/**'
+      - 'scripts/**'
+      - '*.html'
+      - '*.css'
+      - '*.js'
+      - 'requirements.txt'
+      - '.github/workflows/deploy.yml'
   workflow_dispatch:
 
 permissions:
@@ -16,6 +26,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'

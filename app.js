@@ -58,6 +58,77 @@
     return a;
   }
 
+  let historyObserver;
+  function renderHistory() {
+    content.replaceChildren(heading("学習記録"));
+    updateNavigation("history");
+    document.title = "学習記録 | 知識台帳";
+    const months = new Map(), unknown = [];
+    for (const entry of data.ledger) {
+      const a = element("a", "history-link", entry.title);
+      a.href = linkTo("ledger", entry.id);
+      const match = entry.id.match(/^(\d{4})-(\d{2})-(\d{2})(?:-|$)/);
+      const [, y, m, d] = (match || []).map(Number);
+      const days = new Date(Date.UTC(y, m, 0)).getUTCDate();
+      if (!match || m < 1 || m > 12 || d < 1 || d > days) {
+        unknown.push(a);
+        continue;
+      }
+      const month = y * 12 + m - 1;
+      if (!months.has(month)) months.set(month, []);
+      months.get(month).push({ a, fraction: (days - d + 0.5) / days });
+    }
+    if (!data.ledger.length) content.append(element("p", "empty", "台帳に記事はまだありません。"));
+    if (unknown.length) content.append(element("h2", "", "時期不明"), ...unknown);
+    if (!months.size) return;
+    const axis = element("div", "history-axis");
+    content.children[0].after(axis);
+    const rows = [];
+    for (let i = Math.max(...months.keys()); i >= Math.min(...months.keys()); i--) {
+      const month = element("section", "history-month");
+      const label = Math.floor(i / 12) + "/" + String(i % 12 + 1).padStart(2, "0");
+      const items = months.get(i) || [];
+      month.append(element("h2", "", label), ...items.map(item => item.a));
+      axis.append(month);
+      rows.push({ month, items });
+    }
+    // 同じ縮尺を保つ。折り返しを実測し、下端にはみ出す場合は末尾から詰め直す。
+    function arrange() {
+      let height = 240;
+      for (const {items} of rows) {
+        let required = 36;
+        for (const item of items) {
+          item.h = item.a.offsetHeight + 9;
+          required += item.h;
+        }
+        height = Math.max(height, required);
+      }
+      for (const {month, items} of rows) {
+
+        let pos = 24;
+        for (const item of items) {
+          item.y = Math.max(pos, Math.round(item.fraction * height - item.h / 2));
+          pos = item.y + item.h;
+        }
+        pos = height - 8;
+        for (let i = items.length - 1; i >= 0; i--) {
+          const item = items[i];
+          pos = Math.min(item.y, pos - item.h);
+          item.y = pos;
+        }
+        // 最新月の未使用部分のみをトリミング。月初の目盛りは常に等間隔。
+        const crop = month === axis.firstElementChild ? Math.max(0, items[0].y - 28) : 0;
+        month.style.height = (height - crop) + "px";
+        for (const item of items) {
+          item.a.style.top = (item.y - crop) + "px";
+        }
+      }
+    }
+    arrange();
+    historyObserver = new ResizeObserver(arrange);
+    for (const {items} of rows) for (const {a} of items) historyObserver.observe(a);
+  }
+
   function renderMemo() {
     content.replaceChildren(heading("メモ"));
     const memo = element("div", "memo-text", data.memo || "");
@@ -301,6 +372,7 @@
       const langClass = [...code.classList].find(name => name.startsWith("language-"));
       if (!langClass || code.children.length) continue;
       const label = langClass.slice("language-".length).toLowerCase();
+      if (label === "mermaid") continue;
       const language = aliases.get(label) || label;
       if (!hljs.getLanguage(language)) continue;
       try {
@@ -310,6 +382,44 @@
       } catch (error) {
         console.warn("Code highlighting failed", language, error);
       }
+    }
+  }
+
+  let mermaidReady, diagramId = 0;
+  async function drawDiagram(code) {
+    const pre = code.parentElement;
+    const figure = element("figure", "diagram");
+    const details = element("details");
+    const summary = element("summary", "", "ソースを表示");
+    pre.replaceWith(figure);
+    details.append(summary, pre);
+    figure.append(details);
+    try {
+      mermaidReady ??= import("https://cdn.jsdelivr.net/npm/mermaid@11.17.2/dist/mermaid.esm.min.mjs")
+        .then(({default: mermaid}) => {
+          mermaid.initialize({startOnLoad: false, theme: "dark", securityLevel: "strict",
+            fontFamily: '"Noto Sans CJK JP", "Yu Gothic", sans-serif',
+            htmlLabels: false, flowchart: {htmlLabels: false}, suppressErrorRendering: true});
+          return mermaid;
+        });
+      const mermaid = await mermaidReady;
+      if (!figure.isConnected) return;
+      const {svg} = await mermaid.render("ledgerDiagram" + ++diagramId, code.textContent);
+      // SVG は画像として隔離し、記事の DOM へ直接挿入しない。
+      const img = element("img");
+      const root = new DOMParser().parseFromString(svg, "image/svg+xml").documentElement;
+      const width = root.viewBox?.baseVal.width;
+      if (width > 0) img.width = Math.ceil(width);
+      img.alt = root.querySelector("title")?.textContent || "Mermaid 図表";
+      img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+      await img.decode();
+      const viewport = element("div", "diagram-scroll");
+      viewport.append(img);
+      figure.prepend(viewport);
+    } catch (error) {
+      details.open = true;
+      summary.textContent = "図を表示できませんでした";
+      pre.before(element("p", "error-message", error.message));
     }
   }
 
@@ -330,6 +440,7 @@
     });
     enableArticleReferences(wrapper);
     highlightCode(wrapper);
+    wrapper.querySelectorAll("pre > code.language-mermaid").forEach(drawDiagram);
     return wrapper;
   }
 
@@ -365,7 +476,10 @@
   function render() {
     if (!data) return;
     const [page, ...parts] = getRoute();
-    if (page === "memo") renderMemo();
+    historyObserver?.disconnect();
+    historyObserver = null;
+    if (page === "history") renderHistory();
+    else if (page === "memo") renderMemo();
     else if (Object.hasOwn(sectionTitles, page)) renderCollection(page, parts);
     else if (page === "article" && parts.length === 2) renderArticle(parts[0], parts[1]);
     else renderNotFound();

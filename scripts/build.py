@@ -6,9 +6,11 @@ import json
 from datetime import datetime, timezone
 import re
 import shutil
+import subprocess
 from pathlib import Path
 
 import yaml
+from article_graph import COLORS, references, sync
 
 ROOT = Path(__file__).resolve().parent.parent
 DEST = ROOT / "dist"
@@ -88,6 +90,61 @@ def read_collection(section: str) -> list[dict]:
     return results
 
 
+def graph_article(value):
+    match = FRONTMATTER.fullmatch(value)
+    if not match:
+        return None
+    meta = yaml.safe_load(match[1])
+    if not isinstance(meta, dict) or not meta.get("title"):
+        return None
+    return dict(title=str(meta["title"]).strip(), genre=genre_parts(meta), links=references(match[2]))
+
+
+def replay_additions(graph):
+    """原本の保存後、各追加時点での位置を再現する。後から題名や参照が変わっても動かさない。"""
+    def git(*args):
+        return subprocess.check_output(["git", *args], cwd=ROOT)
+
+    if not (ROOT / ".git").exists():
+        return
+    if git("rev-parse", "--is-shallow-repository").strip() == b"true":
+        raise RuntimeError("グラフ座標の再現には完全なGit履歴が必要です (fetch-depth: 0)")
+    start = git("log", "-1", "--first-parent", "--format=%H", "--", "content/graph.json").strip().decode()
+    if not start:
+        return
+    paths = ["content/" + section for section in COLORS]
+    commits = git("log", "--first-parent", "--reverse", "--no-renames", "--diff-filter=A",
+                  "--format=%H", start + "..HEAD", "--", *paths).decode().splitlines()
+    cache = {}
+    for commit in commits:
+        articles = {}
+        entries = git("ls-tree", "-rz", commit, "--", *paths).decode().split("\0")
+        for line in filter(None, entries):
+            meta, path = line.split("\t", 1)
+            if not path.endswith(".md") or path.count("/") != 2:
+                continue
+            sha = meta.split()[-1]
+            if sha not in cache:
+                try:
+                    cache[sha] = graph_article(git("cat-file", "blob", sha).decode("utf-8-sig"))
+                except (yaml.YAMLError, UnicodeDecodeError):
+                    cache[sha] = None
+            if cache[sha]:
+                articles[path[8:-3]] = cache[sha]
+        sync(graph, articles)
+
+
+def published_graph(payload):
+    source = CONTENT / "graph.json"
+    graph = json.loads(source.read_text(encoding="utf-8"))
+    articles = {section + "/" + entry["id"]: dict(title=entry["title"], genre=entry["genre"],
+                links=references(entry["body"])) for section in COLORS for entry in payload[section]}
+    if not graph["nodes"] and not graph["deleted"]:
+        return sync(graph, articles, initial=True)
+    replay_additions(graph)
+    return sync(graph, articles)
+
+
 def build() -> None:
     DEST.mkdir(parents=True, exist_ok=True)
     (DEST / "data").mkdir(exist_ok=True)
@@ -112,11 +169,7 @@ def build() -> None:
     (DEST / "data" / "index.json").write_text(
         json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"
     )
-    # グラフは記事と独立した原本。公開JSONとしてそのまま配信する。
-    graph_source = CONTENT / "graph.json"
-    graph_data = json.loads(graph_source.read_text(encoding="utf-8"))
-    if not isinstance(graph_data, dict) or not all(isinstance(graph_data.get(k), list) for k in ("nodes", "edges", "groups")):
-        raise ValueError("content/graph.json の構造が不正です")
+    graph_data = published_graph(payload)
     (DEST / "data" / "graph.json").write_text(
         json.dumps(graph_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )

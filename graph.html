@@ -11,6 +11,9 @@
 <body class="graph-page">
   <main class="graph-main" aria-label="グラフ">
     <div class="graph-surface"><svg id="graph-canvas" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="編集可能な知識グラフ"></svg></div>
+    <div class="graph-legend" aria-label="記事の種類">
+      <span style="color:#56D364">台帳</span><span style="color:#58A6FF">学習ノート</span><span style="color:#FFA657">資料</span>
+    </div>
     <button id="graph-menu-toggle" class="graph-floating-button graph-menu-toggle" type="button" aria-label="サイトメニュー" aria-controls="graph-menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
     <aside id="graph-menu" class="sidebar graph-menu" aria-label="サイトメニュー" hidden>
       <a class="site-title" href="./index.html#/ledger">知識台帳</a>
@@ -20,11 +23,12 @@
         <a href="./index.html#/resources">資料</a>
         <a href="./index.html#/notes">学習ノート</a>
         <a href="./index.html#/ledger">台帳</a>
+        <a href="./index.html#/history" data-nav="history">学習記録</a>
         <a href="./graph.html" aria-current="page">グラフ</a>
       </nav>
     </aside>
-    <button id="graph-edit-toggle" class="graph-floating-button graph-edit-toggle" type="button" aria-controls="graph-tools" aria-expanded="true">編集</button>
-    <aside id="graph-tools" class="graph-inspector graph-tools" aria-label="グラフ編集">
+    <button id="graph-edit-toggle" class="graph-floating-button graph-edit-toggle" type="button" aria-controls="graph-tools" aria-expanded="false">編集</button>
+    <aside id="graph-tools" class="graph-inspector graph-tools" aria-label="グラフ編集" hidden>
       <div class="graph-toolbar" aria-label="グラフ操作">
         <button id="graph-add-node" type="button">＋ ノード</button>
         <button id="graph-connect" type="button">＋ エッジ</button>

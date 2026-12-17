@@ -17,14 +17,14 @@
 .graph-toolbar button:hover, .graph-file-toolbar button:hover, .graph-inspector button:hover { border-color: var(--link); }
 .graph-toolbar .active { background: #1c3b60; border-color: var(--link); }
 .graph-node { cursor: move; }
-.graph-node-label { font-family: system-ui, sans-serif; font-weight: 600; paint-order: stroke; stroke: #0d1117; stroke-width: 3px; stroke-linejoin: round; }
+.graph-node-label { font-family: "Noto Sans CJK JP", "Yu Gothic", sans-serif; font-weight: 600; paint-order: stroke; stroke: #0d1117; stroke-width: 3px; stroke-linejoin: round; }
 .graph-node.selected .graph-node-label { filter: drop-shadow(0 0 3px #58a6ff); text-decoration: underline; }
 .graph-group { cursor: move; }
 .graph-group.selected rect { stroke-width: 4; }
-.graph-group-title { fill: #d6deeb; font: 600 17px system-ui, sans-serif; pointer-events: none; }
+.graph-group-title { fill: #d6deeb; font: 600 17px "Noto Sans CJK JP", "Yu Gothic", sans-serif; pointer-events: none; }
 .graph-edge { cursor: move; }
 .graph-edge.selected > path:first-child { stroke: #58a6ff; }
-.graph-edge-label { fill: #f1f5f9; font: 14px system-ui, sans-serif; paint-order: stroke; stroke: #0d1117; stroke-width: 5px; }
+.graph-edge-label { fill: #f1f5f9; font: 14px "Noto Sans CJK JP", "Yu Gothic", sans-serif; paint-order: stroke; stroke: #0d1117; stroke-width: 5px; }
 .graph-waypoint { fill: #f1f5f9; stroke: #2563eb; stroke-width: 3; cursor: move; }
 .graph-inspector { border: 1px solid var(--border); border-radius: 9px; padding: 12px; background: #111820; font-size: 13px; overflow: auto; }
 #graph-inspector:not(:empty) { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); }
@@ -42,3 +42,9 @@
   .graph-tools { width: min(256px, calc(100vw - 76px)); }
   .graph-menu.sidebar { max-width: calc(100vw - 24px); }
 }
+.graph-legend { position: fixed; left: 12px; bottom: 12px; display: flex; gap: 16px; padding: 6px 12px; background: #0d1117ed; border: 1px solid var(--border); border-radius: 7px; font: 600 13px/1.6 "Noto Sans CJK JP", "Yu Gothic", sans-serif; pointer-events: none; }
+.graph-legend span::before { content: "●"; font-size: 10px; margin-right: 5px; }
+.graph-node.missing .graph-node-label { text-decoration: line-through; opacity: .65; }
+.reading .graph-node, .reading .graph-group, .reading .graph-edge { cursor: grab; }
+.reading .article-node { cursor: pointer; }
+.reading .article-node:hover text, .reading .article-node:focus-visible text { text-decoration: underline; }
