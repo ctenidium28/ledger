@@ -550,6 +550,28 @@
       "y": -959.22412109375,
       "size": 150,
       "color": "#56D364"
+    },
+    {
+      "article": "ledger/2026-12-18-18-17-13-cの型変換",
+      "missing": false,
+      "id": "a-02e0214c54936e3f8dd396b1",
+      "label": "Cの型変換",
+      "description": "",
+      "x": 1482.006591796875,
+      "y": -1151.06787109375,
+      "size": 150,
+      "color": "#56D364"
+    },
+    {
+      "article": "ledger/2026-12-19-13-43-58-printfとscanf",
+      "missing": false,
+      "id": "a-1ebebbea4119568c0219a29f",
+      "label": "printfとscanf",
+      "description": "",
+      "x": 1482.006591796875,
+      "y": -1092.06787109375,
+      "size": 150,
+      "color": "#56D364"
     }
   ],
   "edges": [
@@ -740,6 +762,17 @@
         "a-80f5d83da7a1652a67727afe",
         "a-282ab9547e170f94446fb5b5",
         "a-d3bf32cb075a8cf1719a3bf0"
+      ]
+    },
+    {
+      "path": "計算機科学/C言語",
+      "parentId": "g-044e821c88566c281fbd7835",
+      "id": "g-657dbd400ca8d93036722e31",
+      "name": "C言語",
+      "color": "#758BB3",
+      "nodeIds": [
+        "a-02e0214c54936e3f8dd396b1",
+        "a-1ebebbea4119568c0219a29f"
       ]
     },
     {
