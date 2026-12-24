@@ -520,19 +520,30 @@
       "anchor": "台帳内記事\"NANDtoCPUを振り返って\"を学習ノートに移動する",
       "found_sha": "993a99857cb35a93beb1296a8e4ec8b8a44d6650",
       "processed_approvals": [],
-      "resolved_at": null,
+      "resolved_at": "2026-12-24",
       "references": [
         "content/ledger/2026-12-11-08-54-53-nandtocpuを振り返って.md"
-      ]
+      ],
+      "resolution": "依頼元から移動依頼が削除され、旧記事と同一内容の学習ノートを確認。",
+      "withdrawal_commit": "f50af22344e895181a4fdd0f83f749cc640521ed",
+      "resolution_type": "withdrawn",
+      "current_path": "content/notes/2026-12-17-04-33-11-nandtocpuを振り返って.md"
     },
     "tmp/patrol/2026-12-17.md#06": {
       "status": "FIX",
       "source": "content/notes/2026-12-16-06-24-48-複雑性に関する考察.md",
       "anchor": "有限オートマンであれば",
       "found_sha": "200fb26e2ce43d6c821f1224a26cdf2dbf6ba17e",
-      "processed_approvals": [],
-      "resolved_at": null,
-      "proposal": "「複雑性に関する考察」の「閉集合性」で、「有限オートマン」を、後段と同じ「有限オートマトン」に修正する案。"
+      "processed_approvals": [
+        {
+          "record": "tmp/patrol/2026-12-17.md",
+          "text": "06 承認",
+          "processed_at": "2026-12-24"
+        }
+      ],
+      "resolved_at": "2026-12-24",
+      "proposal": "「複雑性に関する考察」の「閉集合性」で、「有限オートマン」を、後段と同じ「有限オートマトン」に修正する案。",
+      "resolution": "「複雑性に関する考察」の「閉集合性」で、承認案どおり「有限オートマトン」と修正済みであることを確認。"
     },
     "tmp/patrol/2026-12-24.md#01": {
       "status": "NG",
@@ -540,6 +551,15 @@
       "anchor": "巡回未完了（実行中）",
       "found_sha": "58b51837a0af05d25a9e61c35a07e634e9e23d9a",
       "resolved_at": null
+    },
+    "tmp/patrol/2026-12-24.md#02": {
+      "status": "OK",
+      "source": "content/notes/2026-12-16-06-24-48-複雑性に関する考察.md",
+      "anchor": "有限オートマンであれば",
+      "found_sha": "f606f1029f308884ec2e3c3028d8242cb5871792",
+      "processed_approvals": [],
+      "resolved_at": "2026-12-24",
+      "approval": "tmp/patrol/2026-12-17.md#06"
     }
   },
   "runs": {
@@ -805,7 +825,7 @@
         "content/ledger/2026-11-20-16-43-11-.md",
         "content/ledger/2026-11-29-20-41-24-sn121-122-1210.md"
       ],
-      "next_item_id": 2,
+      "next_item_id": 3,
       "rules_sha": "37ff1e1bcfc3c5322d3b9286b2b8b2019dbe355f",
       "request_blocks": 0
     }
