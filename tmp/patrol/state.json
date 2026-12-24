@@ -14,9 +14,11 @@
       "references": []
     },
     "content/ledger/2026-11-07-16-16-17-mn26.md": {
-      "checked_sha": "55383ca55a25bc4993942c1cdeae404c6fce05ec",
-      "checked_at": "2026-12-10",
-      "references": []
+      "checked_sha": "87cba2ed678af1b4da4ff60a81da5c5e4bb06754",
+      "checked_at": "2026-12-24",
+      "references": [
+        "content/resources/2026-12-10-09-00-00-mn26-ja.md"
+      ]
     },
     "content/ledger/2026-11-07-16-24-01-.md": {
       "checked_sha": "2c3955ad0c34f7a00d043ee06265f5e854e76b06",
@@ -113,7 +115,7 @@
     },
     "content/ledger/2026-11-20-16-43-11-.md": {
       "checked_sha": "b700f5818f8cdcce13cf26ad9c5ac83878bb0918",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-24",
       "references": [
         "content/ledger/2026-11-07-16-16-17-mn26.md"
       ]
@@ -135,7 +137,7 @@
     },
     "content/ledger/2026-11-29-20-41-24-sn121-122-1210.md": {
       "checked_sha": "60111062a7e554b805f2f62cfe3f7a86f960929e",
-      "checked_at": "2026-12-17",
+      "checked_at": "2026-12-24",
       "references": [
         "content/resources/2026-11-30-01-50-24-sn12-1-ja.md",
         "content/resources/2026-11-30-01-50-24-sn12-2-ja.md",
@@ -144,18 +146,18 @@
       ]
     },
     "content/notes/2026-11-06-11-59-55-d.md": {
-      "checked_sha": "d357c307a5e4dec5e14ab7519254fce607396841",
-      "checked_at": "2026-12-05",
+      "checked_sha": "1c5285d72823dcb7cd8f3a0425d751b8f2a7333b",
+      "checked_at": "2026-12-24",
       "references": []
     },
     "content/notes/2026-11-18-08-58-29-2.md": {
-      "checked_sha": "2c695162ccd98ccee20d2c54b9a450d31b64ade9",
-      "checked_at": "2026-12-05",
+      "checked_sha": "0846574b8278a4bcb882a56f21fc87a9fd3b53ff",
+      "checked_at": "2026-12-24",
       "references": []
     },
     "content/notes/2026-11-18-15-49-40-3.md": {
-      "checked_sha": "9dc0e100786a940e1634f6795e9807323a195ab0",
-      "checked_at": "2026-12-05",
+      "checked_sha": "e60f0905658b14df62c58cc8c5a28d83f1a84793",
+      "checked_at": "2026-12-24",
       "references": []
     },
     "content/notes/2026-11-20-05-28-21-.md": {
@@ -164,48 +166,48 @@
       "references": []
     },
     "content/notes/2026-11-26-18-47-50-.md": {
-      "checked_sha": "84161f18cddcb030f5d11bf324c83c6665c078dd",
-      "checked_at": "2026-12-05",
+      "checked_sha": "38d7a22ea85369836be347cb36d06437d64044cb",
+      "checked_at": "2026-12-24",
       "references": []
     },
     "content/notes/2026-12-01-15-40-21-条文形式の決済.md": {
-      "checked_sha": "071338dde8c0ba0c63a9c24d9a6a02527710a79f",
-      "checked_at": "2026-12-05",
+      "checked_sha": "4373eca7ac8404180fb600509f3c270fe9ea5d02",
+      "checked_at": "2026-12-24",
       "references": []
     },
     "content/resources/2026-11-26-15-18-00-chandogya-upanishad-6.md": {
-      "checked_sha": "6001e363c9171663dffce05fb6e4099fa2d413ba",
-      "checked_at": "2026-12-05",
+      "checked_sha": "a6270810db3d6233b3c43a349e2caca6fa1c4ca1",
+      "checked_at": "2026-12-24",
       "references": []
     },
     "content/resources/2026-11-26-15-25-00-heraclitus-fragments-1.md": {
-      "checked_sha": "0368d2a14688d945756e63b9a3439f84bbcd0ea9",
-      "checked_at": "2026-12-05",
+      "checked_sha": "3d6760ca58cc591f18d55c65eaed718350a7a21f",
+      "checked_at": "2026-12-24",
       "references": []
     },
     "content/resources/2026-11-26-15-25-01-heraclitus-fragments-2.md": {
-      "checked_sha": "c5ef380034dabdd93158043729573e4dedddb872",
-      "checked_at": "2026-12-05",
+      "checked_sha": "4da25bbe47d629ea1b1a7f7c9ee3e67e558e22f7",
+      "checked_at": "2026-12-24",
       "references": []
     },
     "content/resources/2026-11-30-01-50-24-sn12-1-ja.md": {
-      "checked_sha": "f383a2517df350c95c03c16821f56808d156f1c8",
-      "checked_at": "2026-12-05",
+      "checked_sha": "ecdb868d83e196feb5fcd57da7af68779a11abec",
+      "checked_at": "2026-12-24",
       "references": []
     },
     "content/resources/2026-11-30-01-50-24-sn12-10-ja.md": {
-      "checked_sha": "0609a18746f9513218147a9593708fb529c798f5",
-      "checked_at": "2026-12-05",
+      "checked_sha": "03899c68180887634b263b6f3ed3343f0fd243c0",
+      "checked_at": "2026-12-24",
       "references": []
     },
     "content/resources/2026-11-30-01-50-24-sn12-15-ja.md": {
-      "checked_sha": "9d435d2d4abcfe077f07aa12140f3c27e3fee746",
-      "checked_at": "2026-12-05",
+      "checked_sha": "e1cc378fcc40c3ece8c511e056a3b10a0e322ee3",
+      "checked_at": "2026-12-24",
       "references": []
     },
     "content/resources/2026-11-30-01-50-24-sn12-2-ja.md": {
-      "checked_sha": "3a4fc870cc3d600a4dab6caa2e71ca362d41c881",
-      "checked_at": "2026-12-05",
+      "checked_sha": "74f1333f732a2cea29849f347cce4e8832ad0875",
+      "checked_at": "2026-12-24",
       "references": []
     },
     "content/ledger/2026-12-05-02-22-07-sn56精読.md": {
@@ -268,10 +270,41 @@
       "references": []
     },
     "content/notes/2026-12-16-06-24-48-複雑性に関する考察.md": {
-      "checked_sha": "200fb26e2ce43d6c821f1224a26cdf2dbf6ba17e",
-      "checked_at": "2026-12-17",
+      "checked_sha": "f606f1029f308884ec2e3c3028d8242cb5871792",
+      "checked_at": "2026-12-24",
       "references": [
-        "content/ledger/2026-11-16-08-33-44-sr.md"
+        "content/ledger/2026-12-17-12-04-30-finite-automaton.md",
+        "content/ledger/2026-11-16-08-33-44-sr.md",
+        "content/ledger/2026-12-10-02-24-48-再帰関数のアセンブリによる実装.md"
+      ]
+    },
+    "content/ledger/2026-12-17-12-04-30-finite-automaton.md": {
+      "checked_sha": "db654a613a10686005ad13fde81c3c49500d1727",
+      "checked_at": "2026-12-24",
+      "references": [
+        "content/notes/2026-12-16-06-24-48-複雑性に関する考察.md"
+      ]
+    },
+    "content/ledger/2026-12-18-18-17-13-cの型変換.md": {
+      "checked_sha": "4ae08646a02faf4ad265c0084bc6f5c8feab67d7",
+      "checked_at": "2026-12-24",
+      "references": []
+    },
+    "content/ledger/2026-12-19-13-43-58-printfとscanf.md": {
+      "checked_sha": "0854301e396ed951e1191c28ee181c0c08e3fa0b",
+      "checked_at": "2026-12-24",
+      "references": []
+    },
+    "content/ledger/2026-12-21-23-45-38-ポインタと有向グラフ.md": {
+      "checked_sha": "dc81d6f75b764cbb3c5f00593ba947e76fe380dc",
+      "checked_at": "2026-12-24",
+      "references": []
+    },
+    "content/notes/2026-12-17-04-33-11-nandtocpuを振り返って.md": {
+      "checked_sha": "b57c9392867b969f01dabd2a81e7cea9988e418d",
+      "checked_at": "2026-12-24",
+      "references": [
+        "content/ledger/2026-11-17-03-21-01-.md"
       ]
     }
   },
@@ -550,7 +583,8 @@
       "source": "tmp/patrol/2026-12-24.md",
       "anchor": "巡回未完了（実行中）",
       "found_sha": "58b51837a0af05d25a9e61c35a07e634e9e23d9a",
-      "resolved_at": null
+      "resolved_at": "2026-12-24",
+      "resolution": "検査と依頼確認を完了"
     },
     "tmp/patrol/2026-12-24.md#02": {
       "status": "OK",
@@ -610,7 +644,9 @@
       "pending": [],
       "next_item_id": 6,
       "rules_sha": "37ff1e1bcfc3c5322d3b9286b2b8b2019dbe355f",
-      "request_blocks": 0
+      "request_blocks": 0,
+      "record_removed_at": "2026-12-24",
+      "final_record_sha": "ed29ee4696d6a80174f4af4afe4bd7470b738bee"
     },
     "2026-12-10": {
       "status": "completed",
@@ -744,7 +780,7 @@
       "deferred_rechecks": []
     },
     "2026-12-24": {
-      "status": "in_progress",
+      "status": "completed",
       "start_head": "58b51837a0af05d25a9e61c35a07e634e9e23d9a",
       "targets": {
         "content/ledger/2026-11-06-11-23-33-1.md": "38f6e473860bae4e710e4eab133144d4ae107ba2",
@@ -801,33 +837,17 @@
         "content/resources/2026-11-30-01-50-24-sn12-2-ja.md": "74f1333f732a2cea29849f347cce4e8832ad0875",
         "content/resources/2026-12-10-09-00-00-mn26-ja.md": "2a78c544dd264072eac907e33695f748f69e7a69"
       },
-      "checked_count": 0,
-      "pending": [
-        "content/notes/2026-12-16-06-24-48-複雑性に関する考察.md",
-        "content/ledger/2026-11-07-16-16-17-mn26.md",
-        "content/ledger/2026-12-17-12-04-30-finite-automaton.md",
-        "content/ledger/2026-12-18-18-17-13-cの型変換.md",
-        "content/ledger/2026-12-19-13-43-58-printfとscanf.md",
-        "content/ledger/2026-12-21-23-45-38-ポインタと有向グラフ.md",
-        "content/notes/2026-11-06-11-59-55-d.md",
-        "content/notes/2026-11-18-08-58-29-2.md",
-        "content/notes/2026-11-18-15-49-40-3.md",
-        "content/notes/2026-11-26-18-47-50-.md",
-        "content/notes/2026-12-01-15-40-21-条文形式の決済.md",
-        "content/notes/2026-12-17-04-33-11-nandtocpuを振り返って.md",
-        "content/resources/2026-11-26-15-18-00-chandogya-upanishad-6.md",
-        "content/resources/2026-11-26-15-25-00-heraclitus-fragments-1.md",
-        "content/resources/2026-11-26-15-25-01-heraclitus-fragments-2.md",
-        "content/resources/2026-11-30-01-50-24-sn12-1-ja.md",
-        "content/resources/2026-11-30-01-50-24-sn12-10-ja.md",
-        "content/resources/2026-11-30-01-50-24-sn12-15-ja.md",
-        "content/resources/2026-11-30-01-50-24-sn12-2-ja.md",
-        "content/ledger/2026-11-20-16-43-11-.md",
-        "content/ledger/2026-11-29-20-41-24-sn121-122-1210.md"
-      ],
+      "checked_count": 21,
+      "pending": [],
       "next_item_id": 3,
       "rules_sha": "37ff1e1bcfc3c5322d3b9286b2b8b2019dbe355f",
-      "request_blocks": 0
+      "request_blocks": 0,
+      "inventory_at_finish": 53,
+      "open_items": [],
+      "deferred_rechecks": [],
+      "removed_records": [
+        "tmp/patrol/2026-12-05.md"
+      ]
     }
   }
 }
