@@ -296,8 +296,8 @@
       "references": []
     },
     "content/ledger/2026-12-21-23-45-38-ポインタと有向グラフ.md": {
-      "checked_sha": "dc81d6f75b764cbb3c5f00593ba947e76fe380dc",
-      "checked_at": "2026-12-24",
+      "checked_sha": "08c77ecac4401baab0fa24d59d604543a55437b7",
+      "checked_at": "2026-12-31",
       "references": []
     },
     "content/notes/2026-12-17-04-33-11-nandtocpuを振り返って.md": {
@@ -306,6 +306,21 @@
       "references": [
         "content/ledger/2026-11-17-03-21-01-.md"
       ]
+    },
+    "content/ledger/2026-12-27-07-06-10-ポインタ演算.md": {
+      "checked_sha": "ff5c499bb00ad573bf5b042f2617e99b55b5688f",
+      "checked_at": "2026-12-31",
+      "references": []
+    },
+    "content/notes/2026-12-28-02-04-43-文字列リテラルと配列.md": {
+      "checked_sha": "4bc8370d5c8bd66e3f7350be437ab3457d7afea8",
+      "checked_at": "2026-12-31",
+      "references": []
+    },
+    "content/resources/2026-12-27-00-24-47-c17規格書-日本語訳-抄訳.md": {
+      "checked_sha": "556363950722873cf1b0c0c91c341e7f618d524a",
+      "checked_at": "2026-12-31",
+      "references": []
     }
   },
   "items": {
@@ -600,7 +615,8 @@
       "source": "tmp/patrol/2026-12-31.md",
       "anchor": "巡回未完了（実行中）",
       "found_sha": "5dc1758fa07f2df5dde96e2266830c240814eee9",
-      "resolved_at": null
+      "resolved_at": "2026-12-31",
+      "resolution": "検査・依頼確認を完了。報告事項なし。"
     }
   },
   "runs": {
@@ -857,7 +873,7 @@
       ]
     },
     "2026-12-31": {
-      "status": "in_progress",
+      "status": "completed",
       "start_head": "5dc1758fa07f2df5dde96e2266830c240814eee9",
       "targets": {
         "content/ledger/2026-11-06-11-23-33-1.md": "38f6e473860bae4e710e4eab133144d4ae107ba2",
@@ -917,16 +933,15 @@
         "content/resources/2026-12-10-09-00-00-mn26-ja.md": "2a78c544dd264072eac907e33695f748f69e7a69",
         "content/resources/2026-12-27-00-24-47-c17規格書-日本語訳-抄訳.md": "556363950722873cf1b0c0c91c341e7f618d524a"
       },
-      "checked_count": 0,
-      "pending": [
-        "content/ledger/2026-12-21-23-45-38-ポインタと有向グラフ.md",
-        "content/ledger/2026-12-27-07-06-10-ポインタ演算.md",
-        "content/notes/2026-12-28-02-04-43-文字列リテラルと配列.md",
-        "content/resources/2026-12-27-00-24-47-c17規格書-日本語訳-抄訳.md"
-      ],
+      "checked_count": 4,
+      "pending": [],
       "next_item_id": 2,
       "rules_sha": "37ff1e1bcfc3c5322d3b9286b2b8b2019dbe355f",
-      "request_blocks": 0
+      "request_blocks": 0,
+      "inventory_at_finish": 56,
+      "open_items": [],
+      "deferred_rechecks": [],
+      "removed_records": []
     }
   }
 }
