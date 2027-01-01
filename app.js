@@ -409,7 +409,7 @@
       const img = element("img");
       const root = new DOMParser().parseFromString(svg, "image/svg+xml").documentElement;
       const width = root.viewBox?.baseVal.width;
-      if (width > 0) img.width = Math.ceil(width);
+      if (width > 0) img.width = Math.ceil(width * 1.3);
       img.alt = root.querySelector("title")?.textContent || "Mermaid 図表";
       img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
       await img.decode();
