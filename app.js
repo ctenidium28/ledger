@@ -40,6 +40,7 @@
   }
 
   function updateNavigation(section) {
+    content.dataset.section = section;
     navigation.forEach(a => {
       if (a.dataset.nav === section) a.setAttribute("aria-current", "page");
       else a.removeAttribute("aria-current");
@@ -350,6 +351,7 @@
         close.setAttribute("aria-label", "参照記事を閉じる");
         heading.append(close);
         const panel = element("span", "article-reference-panel");
+        panel.dataset.section = reference.section;
         const tags = renderTags(reference.entry);
         if (tags) panel.append(tags);
         // 再帰参照を自動では展開しない。クリック時のみ次の階層を生成する。

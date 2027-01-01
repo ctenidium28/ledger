@@ -17,14 +17,14 @@
     <button id="graph-menu-toggle" class="graph-floating-button graph-menu-toggle" type="button" aria-label="サイトメニュー" aria-controls="graph-menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
     <aside id="graph-menu" class="sidebar graph-menu" aria-label="サイトメニュー" hidden>
       <a class="site-title" href="./index.html#/ledger">知識台帳</a>
-      <a class="create-button" href="https://app.pagescms.org/" target="_blank" rel="noopener noreferrer">＋ 新規作成</a>
+      <!-- <a class="create-button" href="https://app.pagescms.org/" target="_blank" rel="noopener noreferrer">＋ 新規作成</a> -->
       <nav class="navigation" aria-label="ページ移動">
-        <a href="./index.html#/memo">メモ</a>
-        <a href="./index.html#/resources">資料</a>
-        <a href="./index.html#/notes">学習ノート</a>
-        <a href="./index.html#/ledger">台帳</a>
+        <a href="./index.html#/memo" data-nav="memo">メモ</a>
+        <a href="./index.html#/resources" data-nav="resources">資料</a>
+        <a href="./index.html#/notes" data-nav="notes">学習ノート</a>
+        <a href="./index.html#/ledger" data-nav="ledger">台帳</a>
         <a href="./index.html#/history" data-nav="history">学習記録</a>
-        <a href="./graph.html" aria-current="page">グラフ</a>
+        <a href="./graph.html" data-nav="graph" aria-current="page">グラフ</a>
       </nav>
     </aside>
     <button id="graph-edit-toggle" class="graph-floating-button graph-edit-toggle" type="button" aria-controls="graph-tools" aria-expanded="false">編集</button>

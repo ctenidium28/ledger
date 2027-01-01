@@ -21,6 +21,11 @@
   --muted: #9aa7b2;
   --muted-soft: #8b949e;
   --link: #58a6ff;
+  --theme-ledger: #56d364;
+  --theme-notes: #58a6ff;
+  --theme-resources: #ffa657;
+  --theme-other: #d0d0d0;
+  --theme: var(--theme-other);
   --border: #30363d;
   --hover: #21262d;
   --selected: #30363d;
@@ -31,6 +36,11 @@
   --sidebar-create-font-size: 12px;
   --sidebar-nav-font-size: 15px;
 }
+/* メニュー・ページ本体・展開した参照記事のそれぞれで所属色を決める。 */
+[data-nav="ledger"], [data-section="ledger"] { --theme: var(--theme-ledger); }
+[data-nav="notes"], [data-section="notes"] { --theme: var(--theme-notes); }
+[data-nav="resources"], [data-section="resources"] { --theme: var(--theme-resources); }
+
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
@@ -93,12 +103,20 @@ button { cursor: pointer; }
 .create-button:hover, .create-button:focus-visible { background: var(--primary-border); text-decoration: none; }
 .navigation { display: flex; flex-direction: column; gap: 3px; margin-top: 18px; }
 .navigation a {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: 9px;
   padding: 7px 10px;
   font-size: var(--sidebar-nav-font-size);
   color: var(--text);
   border: 1px solid transparent;
   border-radius: 6px;
+}
+.navigation a::before {
+  content: "";
+  flex: 0 0 2px;
+  height: 1.1em;
+  background: var(--theme);
 }
 .navigation a:hover { text-decoration: none; background: var(--hover); }
 .navigation a[aria-current="page"] {
@@ -119,6 +137,10 @@ button { cursor: pointer; }
   margin: 0 0 24px;
   padding-bottom: 18px;
   border-bottom: 1px solid var(--border);
+}
+.section-heading h1, .article-head h1 {
+  border-left: 3px solid var(--theme);
+  padding-left: 12px;
 }
 .section-heading h1 {
   margin: 0;
@@ -253,7 +275,7 @@ button { cursor: pointer; }
 }
 .article-reference-panel {
   display: block; margin: 10px 0 15px; padding: 14px 17px;
-  background: var(--background); border-left: 3px solid var(--link);
+  background: var(--background); border-left: 3px solid var(--theme);
   border-radius: 0 7px 7px 0; font-size: .9em;
   max-height: 75vh; overflow-y: auto; overflow-x: auto;
 }
@@ -270,7 +292,7 @@ button { cursor: pointer; }
 .history-link { display: block; color: var(--text); font-size: 16px; line-height: 1.5; overflow-wrap: anywhere; }
 .history-month .history-link { position: absolute; left: 19px; right: 0; }
 .history-link:hover { color: var(--link); }
-.history-month .history-link::before { content: ""; position: absolute; left: -24px; top: 8px; width: 8px; height: 8px; border-radius: 50%; background: #56d364; box-shadow: 0 0 0 3px var(--panel); }
+.history-month .history-link::before { content: ""; position: absolute; left: -24px; top: 8px; width: 8px; height: 8px; border-radius: 50%; background: var(--theme-ledger); box-shadow: 0 0 0 3px var(--panel); }
 .history-link:hover::before { background: var(--link); }
 .diagram { margin: 1.2em 0; }
 .diagram-scroll { overflow-x: auto; }
